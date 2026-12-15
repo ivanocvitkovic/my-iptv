@@ -1,6 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="Bosnia and Herzegovina", Bosnia and Herzegovina
 #EXTINF:-1 tvg-id="BHT1.ba" group-title="Bosnia and Herzegovina" tvg-logo="https://i.imgur.com/LEwlEEE.png",BHT 1
 https://webtvstream.bhtelecom.ba/hls13/bhrtportal_hd_1200.m3u8
 #EXTINF:-1 tvg-id="Federalnatelevizija.ba" group-title="Bosnia and Herzegovina" tvg-logo="https://i.imgur.com/astdRrE.png",Federalna televizija
@@ -32,7 +31,6 @@ https://restreamer1.tnt.ba/hls/tntkids.m3u8
 #EXTINF:-1 tvg-id="TVSlonExtra.ba" group-title="Bosnia and Herzegovina" tvg-logo="https://i.imgur.com/AohYgH1.png",TV Slon Extra
 http://31.47.0.130:8082
 
-#EXTINF:-1 group-title="Croatia", Croatia
 #EXTINF:-1 tvg-id="BravoKidsTV.hr" group-title="Croatia" tvg-logo="https://i.imgur.com/JcJ6fQ9.png",Bravo! Kids TV
 https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr" group-title="Croatia" tvg-logo="https://i.imgur.com/FCb7Ag2.png",CMC TV
@@ -82,7 +80,6 @@ https://stream.agatin.hr:3727/live/tvnovalive.m3u8
 #EXTINF:-1 tvg-id="TVZapad.hr" group-title="Croatia" tvg-logo="https://i.imgur.com/cgCeX12.png",TV Zapad
 http://85.94.67.158/TVZAPAD/index.fmp4.m3u8
 
-#EXTINF:-1 group-title="Serbia", Serbia
 #EXTINF:-1 tvg-id="BelleAmie.rs" group-title="Serbia" tvg-logo="https://i.imgur.com/tOlN5Rz.png",Belle Amie
 http://93.86.254.37:52935/live/web/playlist.m3u8
 #EXTINF:-1 tvg-id="DMSat.rs" group-title="Serbia" tvg-logo="https://i.imgur.com/LdeA1Cn.png",DM Sat
@@ -154,7 +151,6 @@ https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-id="ZICOTV.rs" group-title="Serbia" tvg-logo="https://i.imgur.com/8wbTnNW.png",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 
-#EXTINF:-1 group-title="Canada (English)", Canada (English)
 #EXTINF:-1 tvg-id="3ABNCanada.ca" group-title="Canada (English)" tvg-logo="https://i.imgur.com/U99CsEc.png",3ABN Canada
 https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8
 #EXTINF:-1 tvg-id="AmazingDiscoveriesTV.ca" group-title="Canada (English)" tvg-logo="https://i.imgur.com/I0oPFTj.png",Amazing Discoveries TV
@@ -412,7 +408,6 @@ https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca" group-title="Canada (English)" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",ZenLIFE by Stingray
 https://jmp2.uk/plu-696998dfa2b623e8b20125a3.m3u8
 
-#EXTINF:-1 group-title="International (English)", International (English)
 #EXTINF:-1 tvg-id="00sReplay.us" group-title="International (English)" tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 tvg-id="10Bold.au" group-title="International (English)" tvg-logo="https://i.imgur.com/2xglh33.png",10 Bold Adelaide
@@ -7858,7 +7853,6 @@ https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport.kg" group-title="International (English)" tvg-logo="https://i.imgur.com/ORCu0w0.png",УТРК Спорт
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
 
-#EXTINF:-1 group-title="Sports", Sports
 #EXTINF:-1 tvg-id="30AGolfKingdom.us" group-title="Sports" tvg-logo="https://i.imgur.com/Lv53nh4.png",30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="5Gold.il" group-title="Sports" tvg-logo="https://i.imgur.com/zFLRfXh.png",5Gold
@@ -9358,7 +9352,6 @@ http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8
 #EXTINF:-1 tvg-id="JiangsuSportsLeisureChannel.cn" group-title="Sports" tvg-logo="https://www.tvchinese.net/uploads/tv/jsty.jpg",江苏体育
 http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8
 
-#EXTINF:-1 group-title="Movies & Entertainment", Movies & Entertainment
 #EXTINF:-1 tvg-id="AndTV.in" group-title="Movies & Entertainment" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022RLRS.png?lock=720x540",&TV International
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusMaisUm.br" group-title="Movies & Entertainment" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",+MaisUm
@@ -13694,7 +13687,6 @@ http://183.207.248.71/gitv/live1/G_JSYS/G_JSYS
 #EXTINF:-1 tvg-id="JiangsuVarietyChannel.cn" group-title="Movies & Entertainment" tvg-logo="https://www.tvchinese.net/uploads/tv/jszy.jpg",江苏综艺
 http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
 
-#EXTINF:-1 group-title="Documentary", Documentary
 #EXTINF:-1 tvg-id="30ALoomeredTV.us" group-title="Documentary" tvg-logo="https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801",30A Loomered TV
 https://30a-tv.com/loomer.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru" group-title="Documentary" tvg-logo="https://i.imgur.com/NfnAiTR.png",365 days TV
