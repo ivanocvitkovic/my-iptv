@@ -39,6 +39,33 @@ def get_json(name):
 def safe_attr(value):
     return str(value or "").replace('"', "'").replace("\\n", " ").strip()
 
+def read_custom_entries(existing_urls):
+    """Read user-maintained M3U entries without modifying custom.m3u."""
+    try:
+        with open("custom.m3u", "r", encoding="utf-8") as source:
+            raw_lines = source.read().splitlines()
+    except FileNotFoundError:
+        return []
+
+    entries = []
+    pending = []
+    for line in raw_lines:
+        line = line.strip()
+        if not line or line == "#EXTM3U":
+            continue
+        if line.startswith("#"):
+            pending.append(line)
+            continue
+        if line.startswith(("http://", "https://", "rtmp://", "rtsp://")):
+            if line not in existing_urls:
+                entries.extend(pending)
+                entries.append(line)
+                existing_urls.add(line)
+            pending = []
+        else:
+            pending = []
+    return entries
+
 def main():
     channels = get_json("channels")
     feeds = get_json("feeds")
@@ -107,7 +134,6 @@ def main():
         if not entries:
             continue
         lines.append("")
-        lines.append(f'#EXTINF:-1 group-title="{safe_attr(group_name)}", {safe_attr(group_name)}')
         for item in entries:
             attrs = [
                 f'tvg-id="{safe_attr(item["id"])}"',
