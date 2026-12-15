@@ -108,7 +108,6 @@ def main():
             continue
         lines.append("")
         lines.append(f'#EXTINF:-1 group-title="{safe_attr(group_name)}", {safe_attr(group_name)}')
-        lines.append("#EXTVLCOPT:program=0")
         for item in entries:
             attrs = [
                 f'tvg-id="{safe_attr(item["id"])}"',
