@@ -2,4 +2,3 @@
 # Add your own channels below. Do not edit playlist.m3u; it is generated automatically.
 # Format:
 #EXTINF:-1 tvg-id="channel.id" group-title="My Channels",Channel name
-https://example.com/live/channel.m3u8
