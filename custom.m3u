@@ -2,3 +2,7 @@
 # Add your own channels below. Do not edit playlist.m3u; it is generated automatically.
 # Format:
 #EXTINF:-1 tvg-id="channel.id" group-title="My Channels",Channel name
+
+# CityNews official live service: https://toronto.citynews.ca/connect/
+#EXTINF:-1 tvg-id="CityNewsToronto.ca" tvg-category="News" group-title="Canada",CityNews Toronto
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-3MBPS.m3u8
