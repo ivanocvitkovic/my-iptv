@@ -1,0 +1,22 @@
+#EXTM3U
+# Broadcaster page: https://rtvbn.tv/live
+#EXTINF:-1 tvg-id="RTVBN.ba" group-title="Entertainment",BN TV
+https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
+# Broadcaster page: https://www.rtrs.tv/program/uzivo.php
+#EXTINF:-1 tvg-id="RTRSTV.ba",RTRS TV
+https://uzivo.rtrs.tv/tv/live/index.m3u8
+# Broadcaster page: https://tvjadran.hr/
+#EXTINF:-1 tvg-id="TVJadran.hr",TV Jadran
+https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
+# Broadcaster page: https://www.kurir.rs/tv
+#EXTINF:-1 tvg-id="KurirTV.rs" group-title="News",Kurir TV
+https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/index.m3u8
+# Broadcaster page: https://stv.hr/ → http://live.stv.hr/
+#EXTINF:-1 tvg-id="STV.hr",STV
+http://89.201.163.244:8080/hls/hdmi.m3u8
+# Broadcaster page: https://pikanal.rs/
+#EXTINF:-1 tvg-id="TVPiKanal.rs",TV Pi Kanal
+https://stream.pikanal.rs/pikanal/pgm.m3u8
+# Broadcaster page: https://diadora.tv/hd-live-stream/
+#EXTINF:-1 tvg-id="DiadoraTV.hr",Diadora TV
+https://diadoratv.stream:443/live/diadora/playlist.m3u8

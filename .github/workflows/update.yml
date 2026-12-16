@@ -1,38 +1,75 @@
 name: Update IPTV Playlist
-
 on:
   push:
     branches: [main]
+    paths:
+      - generate.py
+      - custom.m3u
+      - official-supplement.m3u
+      - .github/workflows/update.yml
   workflow_dispatch:
   schedule:
     - cron: "0 4 * * *"
 
-permissions:
-  contents: write
+permissions: {}
+concurrency:
+  group: iptv-playlist
+  cancel-in-progress: false
 
 jobs:
-  update:
+  validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: read
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
         with:
-          python-version: "3.12"
-
-      - name: Generate playlist
-        run: python generate.py
-
-      - name: Commit playlist if changed
+          persist-credentials: false
+      - name: Install FFmpeg
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add playlist.m3u custom.m3u
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Validate and generate
+        run: |
+          mkdir -p output
+          if test -f validation-report.json; then cp validation-report.json output/; fi
+          python3 generate.py --output-dir output --workers 24
+      - name: Archive validation results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iptv-results
+          path: output/
+          if-no-files-found: warn
+          retention-days: 14
+
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: iptv-results
+          path: output
+      - name: Publish only validated results
+        run: |
+          git fetch origin main
+          if [ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]; then
+            echo "::error::main changed during validation; refusing to publish stale results"
+            exit 1
+          fi
+          test "$(head -c 7 output/playlist.m3u)" = '#EXTM3U'
+          test "$(grep -c '^#EXTINF:' output/playlist.m3u)" -gt 0
+          cp output/{playlist.m3u,validation-report.json,rejected-streams.json,validated-streams.json} .
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add playlist.m3u validation-report.json rejected-streams.json validated-streams.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update IPTV playlist"
-            git push
-          else
-            echo "Playlist unchanged"
+            git commit -m 'Publish validated IPTV playlist'
+            git push origin HEAD:main
           fi
