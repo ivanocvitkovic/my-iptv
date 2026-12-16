@@ -1,5 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:4
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://live.azenagroup.com/zenith/tracks-a1/index.ll.m3u8"
-#EXT-X-STREAM-INF:BANDWIDTH=8970000,AUDIO="audio"
+#EXT-X-STREAM-INF:BANDWIDTH=7710000,AUDIO="audio"
 https://live.azenagroup.com/zenith/tracks-v1/index.ll.m3u8
