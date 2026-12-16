@@ -6,6 +6,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html import unescape
 import ipaddress
+import hashlib
+import shutil
 import json
 import os
 from pathlib import Path
@@ -16,6 +18,7 @@ from urllib.parse import urljoin, urlsplit
 from urllib.request import urlopen
 
 SOURCE = "https://broadcastatlas.com/official.m3u"
+WRAPPER_BASE = "https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/"
 GUIDE = "https://broadcastatlas.com/guide.xml"
 FEEDS = "https://iptv-org.github.io/api/feeds.json"
 COUNTRIES = dict(BA="Bosnia and Herzegovina", HR="Croatia", RS="Serbia",
@@ -81,7 +84,7 @@ def parse(content, source):
                 channel = attrs.get("tvg-id", "").partition("@")[0]
                 country = channel.rsplit(".", 1)[-1].upper() if "." in channel else ""
                 yield dict(name=attrs["name"], id=channel, logo=attrs.get("tvg-logo", ""),
-                           tag=attrs.get("group-title", ""), country=country, source=source, url=line,
+                           tag=attrs.get("group-title", ""), genre=attrs.get("tvg-category", ""), country=country, source=source, url=line,
                            epg=attrs.get("tvg-id", ""))
             attrs = None
 
@@ -107,13 +110,15 @@ def reason(stderr):
     return "playback failed"
 
 
-def decode(url, frames=30):
+def decode(url, frames=30, manifest=None):
     cmd = ["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "info", "-xerror",
-           "-rw_timeout", "7000000", "-protocol_whitelist", "http,https,tcp,tls,crypto",
-           "-threads", "2", "-i", url, "-map", "0:V:0", "-an", "-sn", "-dn",
+           "-rw_timeout", "7000000", "-protocol_whitelist", "http,https,tcp,tls,crypto,httpproxy" + (",pipe" if manifest else ""),
+           "-threads", "2", *(["-f", "hls"] if manifest else []),
+           "-i", "pipe:0" if manifest else url, "-map", "0:V:0",
+           *(["-map", "0:a:0"] if manifest else ["-an"]), "-sn", "-dn",
            "-vf", "showinfo", "-frames:v", str(frames), "-f", "null", "-"]
     try:
-        p = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE,
+        p = subprocess.run(cmd, input=manifest, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE,
                            encoding="utf-8", errors="replace", timeout=20)
     except subprocess.TimeoutExpired:
         return None, "playback timeout"
@@ -136,10 +141,10 @@ def variants(url):
     try:
         body, effective = fetch(url, seconds=7, limit=400_000)
     except UnicodeError:
-        return [url], None  # Non-HLS video; FFmpeg can inspect it directly.
+        return [(url, None, 0)], None  # Non-HLS video; FFmpeg can inspect it directly.
     except ValueError:
         if not urlsplit(url).path.lower().endswith((".m3u", ".m3u8")):
-            return [url], None
+            return [(url, None, 0)], None
         return [], "oversized HLS playlist"
     except OSError as exc:
         if getattr(exc, "code", None) in {401, 403, 451}:
@@ -150,25 +155,45 @@ def variants(url):
     if not public(effective):
         return [], "non-public redirect"
     if not body.lstrip().startswith("#EXTM3U"):
-        return [url], None
+        return [(url, None, 0)], None
     if "#EXT-X-PLAYLIST-TYPE:VOD" in body or "#EXT-X-ENDLIST" in body:
         return [], "not a live stream"
     if re.search(r'(?m)^#EXT-X-(?:SESSION-)?KEY:.*(?:KEYFORMAT="(?!identity")|METHOD=SAMPLE-AES)', body):
         return [], "DRM or protected format"
     if "#EXT-X-STREAM-INF:" not in body:
-        return [url], None
-    # A child with separate audio would lose that audio in TiviMate. Skip it.
-    external = set(re.findall(r'(?m)^#EXT-X-MEDIA:(?=[^\n]*TYPE=AUDIO)(?=[^\n]*URI=)[^\n]*GROUP-ID="([^"]+)"', body))
-    choices = []
+        return [(url, None, 0)], None
+    # Pin one verified rendition. Pair separately delivered audio in a tiny
+    # M3U8 pointer file; publishing it does not proxy or rehost the media.
+    audio_groups = defaultdict(list)
+    for entry in re.findall(r"(?m)^#EXT-X-MEDIA:(.*)$", body):
+        fields = dict(re.findall(r'([A-Z-]+)=("[^"]*"|[^,]+)', entry))
+        val = lambda key: fields.get(key, "").strip('"')
+        if val("TYPE") == "AUDIO" and val("URI"):
+            audio_groups[val("GROUP-ID")].append((val("LANGUAGE"), val("DEFAULT") == "YES",
+                                                   urljoin(effective, val("URI"))))
+    choices = {}
     for attrs, uri in re.findall(r"(?m)^#EXT-X-STREAM-INF:([^\n]+)\r?\n([^#\s][^\r\n]*)", body):
         child = urljoin(effective, uri.strip())
-        audio = re.search(r'(?:^|,)AUDIO="([^"]+)"', attrs)
-        if (audio and audio[1] in external) or not public(child) or SENSITIVE.search(urlsplit(child).query):
+        if not public(child) or SENSITIVE.search(urlsplit(child).query):
             continue
+        group = re.search(r'(?:^|,)AUDIO="([^"]+)"', attrs)
         size = re.search(r"(?:^|,)RESOLUTION=(\d+)x(\d+)", attrs)
         rank = int(size[1]) * int(size[2]) if size else 0
-        choices.append((rank, child))
-    return list(dict.fromkeys(u for _, u in sorted(choices, reverse=True))), (None if choices else "no standalone HLS rendition without external audio or access token")
+        bandwidth = re.search(r"(?:^|,)BANDWIDTH=(\d+)", attrs)
+        audio = audio_groups.get(group[1], []) if group else []
+        manifest = None
+        if audio:
+            language, _, audio_url = max(audio, key=lambda a: (a[0] in {"en","eng"}, a[1]))
+            if not public(audio_url) or SENSITIVE.search(urlsplit(audio_url).query) or '"' in audio_url:
+                continue
+            manifest = ('#EXTM3U\n#EXT-X-VERSION:4\n'
+                        '#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,'
+                        f'AUTOSELECT=YES,URI="{audio_url}"\n'
+                        f'#EXT-X-STREAM-INF:BANDWIDTH={bandwidth[1] if bandwidth else 8000000},AUDIO="audio"\n'
+                        f'{child}\n')
+        choices.setdefault(child, (rank, manifest))
+    ranked = sorted(choices.items(), key=lambda x: x[1][0], reverse=True)
+    return [(child, manifest, rank) for child, (rank, manifest) in ranked], (None if choices else "no stable public HLS rendition")
 
 
 def validate(item):
@@ -180,12 +205,12 @@ def validate(item):
         urls, load_error = variants(url)
         last = load_error or last
         best = None
-        for child in urls:
-            first, error = decode(child)
+        for child, manifest, rank in urls:
+            first, error = decode(child, manifest=manifest)
             if error:
                 last = error
                 continue
-            second, error = decode(child)
+            second, error = decode(child, manifest=manifest)
             if error:
                 last = "unstable: " + error
                 continue
@@ -196,13 +221,14 @@ def validate(item):
             result = (w * h, w, h, first[2], child)
             if best is None or result > best:
                 best = result
-            if w >= 3840 and h >= 2160:
+                best_manifest = manifest
+            if w >= 3840 and h >= 2160 or rank and w * h >= rank:
                 break
         if best:
             _, w, h, codec, child = best
             return dict(item, result="passed", width=w, height=h, codec=codec,
-                        playback_url=child, attempts=attempt)
-        if last.startswith(("below 720p", "DRM", "not a live", "unsupported video", "no standalone")):
+                        playback_url=child, manifest=best_manifest, attempts=attempt)
+        if last.startswith(("below 720p", "DRM", "not a live", "unsupported video", "no stable")):
             break
         if attempt < 2:
             time.sleep(1)
@@ -252,7 +278,8 @@ def main():
                 rejected.append(dict(item, result="rejected", reason="English not verified for Canada", attempts=0))
                 continue
         tags = [group]
-        genre = ALIASES.get(item["tag"], item["tag"])
+        raw_genre = item["genre"] or item["tag"]
+        genre = ALIASES.get(raw_genre, raw_genre)
         if genre in CATEGORIES and genre not in tags:
             tags.append(genre)
         if item["source"].startswith("Custom"):
@@ -319,6 +346,17 @@ def main():
     if "publication_blocked" in report:
         raise SystemExit("Validation did not produce a safe update; existing playlist unchanged.")
 
+    wrappers = out / "hls"
+    if wrappers.exists():
+        shutil.rmtree(wrappers)
+    for item in accepted:
+        manifest = item.pop("manifest", None)
+        if manifest:
+            wrappers.mkdir(exist_ok=True)
+            name = hashlib.sha256(manifest.encode()).hexdigest()[:24] + ".m3u8"
+            write(wrappers / name, manifest)
+            item["video_url"] = item["playback_url"]
+            item["playback_url"] = WRAPPER_BASE + name
     lines = [f'#EXTM3U url-tvg="{guide}" x-tvg-url="{guide}"']
     for group in ordered:
         for item in sorted((i for i in accepted if group in i["groups"]), key=lambda i: i["name"].casefold()):

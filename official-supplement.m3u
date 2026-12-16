@@ -20,3 +20,15 @@ https://stream.pikanal.rs/pikanal/pgm.m3u8
 # Broadcaster page: https://diadora.tv/hd-live-stream/
 #EXTINF:-1 tvg-id="DiadoraTV.hr",Diadora TV
 https://diadoratv.stream:443/live/diadora/playlist.m3u8
+# Broadcaster page: https://www.cpac.ca/faq (English is the default audio track)
+#EXTINF:-1 tvg-id="CPAC.ca" tvg-category="News" group-title="Canada",CPAC
+https://cpac-ca-live.cdn.vustreams.com/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
+# Broadcaster page: https://www.ola.org/en/get-involved/watch-legislature-action
+#EXTINF:-1 tvg-id="OntarioParliament.ca" group-title="Canada",Ontario Legislature
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
+# Broadcaster page: https://globalnews.ca/live/national/
+#EXTINF:-1 tvg-id="GlobalNews.ca" tvg-category="News" group-title="Canada",Global News National
+https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
+# Broadcaster page: https://novosadska.tv/uzivo-program/
+#EXTINF:-1 tvg-id="NovosadskaTV.rs",Novosadska TV
+https://live.novosadska.tv/hls/mystream.m3u8

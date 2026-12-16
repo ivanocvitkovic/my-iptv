@@ -21,4 +21,4 @@ resolution. `validated-streams.json` records the tested URLs and codecs, and
 drop from the last validated build will not replace the playlist. Failed runs retain
 their available reports as Actions artifacts. Runner playback is not a guarantee
 of availability from another country or at a later time. Some players or streams may
-have regional restrictions, and unsupported external-audio HLS variants are excluded.
+have regional restrictions, and links that require authentication or DRM are excluded.
