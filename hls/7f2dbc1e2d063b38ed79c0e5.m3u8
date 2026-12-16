@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://mcdn.br.de/br/fs/bfs_sued/hls/int/masteraudio1.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=8500800,AUDIO="audio"
+https://mcdn.br.de/br/fs/bfs_sued/hls/int/master1080p5000.m3u8

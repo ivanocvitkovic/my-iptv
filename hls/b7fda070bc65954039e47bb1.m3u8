@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index__1.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=4039200,AUDIO="audio"
+https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index__6.m3u8

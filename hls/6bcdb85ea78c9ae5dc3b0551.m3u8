@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://canalgov-stream.ebc.com.br/GOV-mp4a_128000=20000.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=2241008,AUDIO="audio"
+https://canalgov-stream.ebc.com.br/GOV-avc1_1800000=10000.m3u8
