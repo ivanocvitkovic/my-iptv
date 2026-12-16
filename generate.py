@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html import unescape
+from http.client import HTTPException
 import ipaddress
 import hashlib
 import shutil
@@ -53,9 +54,20 @@ def public(url):
         return False
 
 
-def fetch(url, seconds=20, limit=12_000_000):
+def fetch(url, seconds=20, limit=12_000_000, manifest_only=False):
+    deadline = time.monotonic() + seconds
     with urlopen(url, timeout=seconds) as response:
-        body = response.read(limit + 1)
+        prefix = response.read(16) if manifest_only else b""
+        if manifest_only and not prefix.removeprefix(b"\xef\xbb\xbf").lstrip().startswith(b"#EXTM3U"):
+            return "", response.geturl()  # Let FFmpeg handle direct video.
+        body = bytearray(prefix)
+        while len(body) <= limit:
+            if time.monotonic() >= deadline:
+                raise TimeoutError("HTTP response deadline")
+            chunk = response.read1(min(65536, limit + 1 - len(body)))
+            if not chunk:
+                break
+            body.extend(chunk)
         if len(body) > limit:
             raise ValueError("source exceeds size limit")
         return body.decode("utf-8-sig"), response.geturl()
@@ -65,7 +77,7 @@ def get_source(url):
     for attempt in range(3):
         try:
             return fetch(url)[0]
-        except (OSError, ValueError):
+        except (OSError, HTTPException, ValueError):
             if attempt == 2:
                 raise
             time.sleep(attempt + 1)
@@ -139,14 +151,14 @@ def decode(url, frames=30, manifest=None):
 def variants(url):
     # Only publish a media playlist (not a master that can silently switch to SD).
     try:
-        body, effective = fetch(url, seconds=7, limit=400_000)
+        body, effective = fetch(url, seconds=7, limit=400_000, manifest_only=True)
     except UnicodeError:
         return [(url, None, 0)], None  # Non-HLS video; FFmpeg can inspect it directly.
     except ValueError:
         if not urlsplit(url).path.lower().endswith((".m3u", ".m3u8")):
             return [(url, None, 0)], None
         return [], "oversized HLS playlist"
-    except OSError as exc:
+    except (OSError, HTTPException) as exc:
         if getattr(exc, "code", None) in {401, 403, 451}:
             return [], "access denied or geographically restricted"
         if getattr(exc, "code", None) in {404, 410}:
@@ -294,8 +306,14 @@ def main():
             rejected.append(dict(item, result="rejected", reason="duplicate candidate URL", attempts=0))
         else:
             unique[item["url"]] = item
+    print(f"Validating {len(unique)} candidate URLs", flush=True)
+    results = []
     with ThreadPoolExecutor(max_workers=max(1, min(args.workers, 32))) as pool:
-        results = list(pool.map(validate, unique.values()))
+        for number, result in enumerate(pool.map(validate, unique.values()), 1):
+            results.append(result)
+            if number % 100 == 0:
+                passed_count = sum(r["result"] == "passed" for r in results)
+                print(f"Processed {number}/{len(unique)} URLs; {passed_count} passed playback", flush=True)
     passed = sorted((i for i in results if i["result"] == "passed"),
                     key=lambda i: (i["width"] * i["height"], i["playback_url"].startswith("https://"),
                                    i["source"].startswith("Custom")), reverse=True)
