@@ -31,7 +31,14 @@ ALIASES = {"Animation": "Kids", "Classic": "Movies", "Comedy": "Entertainment",
 GROUPS = [*COUNTRIES.values(), "International", *CATEGORIES]
 CODECS = ("h264", "hevc", "mpeg2video", "vp9", "av1")
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
-SENSITIVE = re.compile(r"(?i)(?:^|[?&])(?:token|access_token|auth|sig|signature|hdnea|hdnts|expires|exp|jwt|x-amz-[^=]+)=")
+SENSITIVE = re.compile(r"(?i)(?:^|[?&])(?:token|access_token|auth|sig|signature|hdnea|hdnts|expires|exp|jwt|hls_ctx|session|sessionid|session_id|wmsauthsign|key-pair-id|x-amz-[^=]+)=")
+
+
+def session_url(url):
+    p = urlsplit(url)
+    return bool(SENSITIVE.search(p.query)
+                or re.search(r"(?i)/chunklist_w\d+(?:[_./]|$)", p.path)
+                or (p.hostname == "stream.ads.ottera.tv" and p.path.startswith("/cl/")))
 
 
 def text(value):
@@ -184,19 +191,26 @@ def variants(url):
             audio_groups[val("GROUP-ID")].append((val("LANGUAGE"), val("DEFAULT") == "YES",
                                                    urljoin(effective, val("URI"))))
     choices = {}
-    for attrs, uri in re.findall(r"(?m)^#EXT-X-STREAM-INF:([^\n]+)\r?\n([^#\s][^\r\n]*)", body):
+    renditions = re.findall(r"(?m)^#EXT-X-STREAM-INF:([^\n]+)\r?\n([^#\s][^\r\n]*)", body)
+    for attrs, uri in renditions:
         child = urljoin(effective, uri.strip())
-        if not public(child) or SENSITIVE.search(urlsplit(child).query):
+        if not public(child):
             continue
         group = re.search(r'(?:^|,)AUDIO="([^"]+)"', attrs)
         size = re.search(r"(?:^|,)RESOLUTION=(\d+)x(\d+)", attrs)
         rank = int(size[1]) * int(size[2]) if size else 0
         bandwidth = re.search(r"(?:^|,)BANDWIDTH=(\d+)", attrs)
         audio = audio_groups.get(group[1], []) if group else []
+        if session_url(child):
+            if len(renditions) == 1:
+                return [(url, None, rank)], None
+            continue
         manifest = None
         if audio:
             language, _, audio_url = max(audio, key=lambda a: (a[0] in {"en","eng"}, a[1]))
-            if not public(audio_url) or SENSITIVE.search(urlsplit(audio_url).query) or '"' in audio_url:
+            if public(audio_url) and session_url(audio_url) and len(renditions) == 1:
+                return [(url, None, rank)], None
+            if not public(audio_url) or session_url(audio_url) or '"' in audio_url:
                 continue
             manifest = ('#EXTM3U\n#EXT-X-VERSION:4\n'
                         '#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,'
@@ -210,7 +224,7 @@ def variants(url):
 
 def validate(item):
     url = item["url"]
-    if not public(url) or SENSITIVE.search(urlsplit(url).query):
+    if not public(url) or session_url(url):
         return dict(item, result="rejected", reason="non-public, credentialed or unsupported URL", attempts=0)
     last = "playback failed"
     for attempt in range(1, 3):
@@ -286,7 +300,7 @@ def main():
         if item["country"] == "CA":
             lang = languages[item["id"].casefold()]
             explicit_english = item["source"] != "Broadcast Atlas Official" and item["tag"] == "Canada"
-            if not ({"eng", "en"} & lang or explicit_english):
+            if not ((lang and lang <= {"eng", "en"} and item["id"] != "StingrayTodaysKPop.ca") or explicit_english):
                 rejected.append(dict(item, result="rejected", reason="English not verified for Canada", attempts=0))
                 continue
         tags = [group]
