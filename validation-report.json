@@ -1,18 +1,19 @@
 {
-  "checked_at": "2026-12-16T11:25:08.723466+00:00",
+  "checked_at": "2026-12-16T11:33:36.756722+00:00",
   "source": "https://broadcastatlas.com/official.m3u",
-  "candidates": 1115,
-  "attempted": 1099,
-  "playable_candidates": 582,
-  "published": 509,
-  "rejected": 606,
+  "candidates": 1116,
+  "attempted": 1095,
+  "playable_candidates": 558,
+  "published": 485,
+  "rejected": 631,
   "resolutions": {
     "3840x2160": 1,
     "2560x1440": 1,
-    "1920x1080": 289,
+    "1920x1080": 268,
     "1664x936": 1,
+    "1920x800": 1,
     "1440x810": 1,
-    "1280x720": 216
+    "1280x720": 212
   },
   "by_category": {
     "Bosnia and Herzegovina": {
@@ -23,20 +24,21 @@
       "1280x720": 4
     },
     "Serbia": {
-      "1920x1080": 2,
+      "1920x1080": 3,
       "1280x720": 2
     },
     "Canada": {
-      "1920x1080": 17,
+      "1920x1080": 13,
       "1280x720": 3
     },
     "USA": {
-      "1920x1080": 29,
-      "1280x720": 29
+      "1920x1080": 27,
+      "1920x800": 1,
+      "1280x720": 28
     },
     "United Kingdom": {},
     "Germany": {
-      "1920x1080": 12,
+      "1920x1080": 10,
       "1280x720": 2
     },
     "France": {
@@ -48,28 +50,28 @@
       "1280x720": 4
     },
     "Spain": {
-      "1920x1080": 12,
-      "1280x720": 11
+      "1920x1080": 11,
+      "1280x720": 12
     },
     "International": {
       "3840x2160": 1,
       "2560x1440": 1,
-      "1920x1080": 205,
+      "1920x1080": 192,
       "1664x936": 1,
       "1440x810": 1,
-      "1280x720": 156
+      "1280x720": 152
     },
     "Sports": {
       "1920x1080": 2,
-      "1280x720": 1
+      "1280x720": 2
     },
     "Movies": {
       "1920x1080": 1,
       "1280x720": 4
     },
     "Entertainment": {
-      "1920x1080": 5,
-      "1280x720": 10
+      "1920x1080": 4,
+      "1280x720": 11
     },
     "Documentary": {
       "1920x1080": 1,
@@ -77,8 +79,8 @@
     },
     "News": {
       "2560x1440": 1,
-      "1920x1080": 48,
-      "1280x720": 35
+      "1920x1080": 46,
+      "1280x720": 32
     },
     "Kids": {
       "1920x1080": 3,
@@ -86,25 +88,25 @@
     }
   },
   "rejection_reasons": {
-    "English not verified for Canada": 10,
+    "English not verified for Canada": 15,
     "duplicate candidate URL": 6,
     "duplicate channel or validated playback URL": 73,
-    "no video track": 166,
-    "invalid media or video not decodable": 4,
+    "no video track": 165,
+    "no stable public HLS rendition": 19,
     "non-public, credentialed or unsupported URL": 110,
     "below 720p (640x360)": 22,
-    "stream not found": 17,
-    "access denied or geographically restricted": 90,
+    "access denied or geographically restricted": 94,
     "below 720p (960x540)": 4,
-    "below 720p (1024x576)": 17,
+    "below 720p (1024x576)": 16,
     "below 720p (200x160)": 1,
-    "below 720p (720x576)": 10,
+    "below 720p (720x576)": 9,
     "below 720p (854x480)": 11,
     "below 720p (320x180)": 1,
-    "connection/read failure": 17,
+    "connection/read failure": 20,
     "below 720p (480x270)": 4,
     "below 720p (800x450)": 1,
     "below 720p (540x360)": 1,
+    "stream not found": 18,
     "below 720p (1152x648)": 1,
     "below 720p (720x406)": 1,
     "below 720p (426x240)": 3,
@@ -115,20 +117,17 @@
     "below 720p (640x352)": 1,
     "below 720p (256x144)": 3,
     "below 720p (718x480)": 1,
-    "playback timeout": 5,
-    "below 720p (640x480)": 2,
-    "below 720p (284x160)": 1,
+    "playback timeout": 6,
+    "invalid media or video not decodable": 4,
     "below 720p (1270x720)": 2,
     "below 720p (864x486)": 2,
     "below 720p (320x216)": 1,
     "below 720p (960x720)": 1,
     "below 720p (1080x608)": 1,
     "below 720p (512x288)": 1,
-    "playback failed": 1,
     "below 720p (270x480)": 1,
     "below 720p (850x480)": 1,
     "below 720p (720x480)": 1,
-    "below 720p (832x468)": 1,
-    "no stable public HLS rendition": 1
+    "below 720p (832x468)": 1
   }
 }
