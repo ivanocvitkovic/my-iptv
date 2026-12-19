@@ -1,5 +1,0 @@
-#EXTM3U
-#EXT-X-VERSION:4
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/audio.en.english.m3u8"
-#EXT-X-STREAM-INF:BANDWIDTH=2410400,AUDIO="audio"
-https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/WIFI-2096k-1080p.m3u8?duration=0
