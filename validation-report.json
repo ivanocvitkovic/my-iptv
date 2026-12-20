@@ -1,23 +1,21 @@
 {
-  "checked_at": "2026-12-19T04:30:59.686300+00:00",
+  "checked_at": "2026-12-20T09:52:15.143468+00:00",
   "source": "https://broadcastatlas.com/official.m3u",
   "candidates": 1116,
   "attempted": 1095,
-  "playable_candidates": 563,
-  "published": 488,
-  "rejected": 628,
+  "playable_candidates": 555,
+  "published": 480,
+  "rejected": 636,
   "resolutions": {
     "3840x2160": 1,
     "2560x1440": 1,
-    "1920x1080": 271,
-    "1728x1080": 1,
-    "1920x800": 1,
+    "1920x1080": 264,
     "1440x810": 1,
-    "1280x720": 212
+    "1280x720": 213
   },
   "by_category": {
     "Bosnia and Herzegovina": {
-      "1280x720": 1
+      "1280x720": 3
     },
     "Croatia": {
       "1920x1080": 1,
@@ -28,13 +26,12 @@
       "1280x720": 2
     },
     "Canada": {
-      "1920x1080": 13,
+      "1920x1080": 12,
       "1280x720": 4
     },
     "USA": {
-      "1920x1080": 26,
-      "1920x800": 1,
-      "1280x720": 29
+      "1920x1080": 28,
+      "1280x720": 27
     },
     "United Kingdom": {},
     "Germany": {
@@ -46,20 +43,19 @@
       "1280x720": 3
     },
     "Italy": {
-      "1920x1080": 7,
+      "1920x1080": 8,
       "1280x720": 4
     },
     "Spain": {
       "1920x1080": 12,
-      "1280x720": 11
+      "1280x720": 14
     },
     "International": {
       "3840x2160": 1,
       "2560x1440": 1,
-      "1920x1080": 196,
-      "1728x1080": 1,
+      "1920x1080": 187,
       "1440x810": 1,
-      "1280x720": 152
+      "1280x720": 150
     },
     "Sports": {
       "1920x1080": 2,
@@ -79,7 +75,7 @@
     },
     "News": {
       "2560x1440": 1,
-      "1920x1080": 47,
+      "1920x1080": 43,
       "1280x720": 34
     },
     "Kids": {
@@ -91,40 +87,41 @@
     "English not verified for Canada": 15,
     "duplicate candidate URL": 6,
     "duplicate channel or validated playback URL": 75,
-    "no video track": 166,
+    "no video track": 168,
     "no stable public HLS rendition": 20,
-    "non-public, credentialed or unsupported URL": 110,
-    "below 720p (640x360)": 22,
-    "access denied or geographically restricted": 90,
-    "below 720p (960x540)": 4,
+    "non-public, credentialed or unsupported URL": 111,
+    "invalid media or video not decodable": 4,
+    "below 720p (640x360)": 24,
+    "access denied or geographically restricted": 91,
+    "below 720p (960x540)": 3,
     "below 720p (1024x576)": 15,
+    "connection/read failure": 15,
     "below 720p (200x160)": 1,
-    "stream not found": 21,
-    "below 720p (720x576)": 10,
-    "connection/read failure": 16,
+    "below 720p (720x576)": 9,
     "below 720p (720x404)": 1,
-    "below 720p (854x480)": 10,
     "below 720p (320x180)": 1,
+    "stream not found": 24,
     "below 720p (858x480)": 1,
     "below 720p (480x270)": 4,
     "below 720p (800x450)": 1,
     "below 720p (540x360)": 1,
+    "below 720p (854x480)": 10,
     "below 720p (1152x648)": 1,
     "below 720p (720x406)": 1,
     "below 720p (426x240)": 2,
     "below 720p (720x400)": 5,
     "below 720p (852x480)": 1,
-    "invalid media or video not decodable": 4,
     "below 720p (1092x614)": 2,
-    "below 720p (640x352)": 1,
+    "below 720p (640x352)": 2,
+    "connection/read timeout": 2,
     "below 720p (718x480)": 1,
-    "playback timeout": 6,
+    "playback timeout": 5,
     "below 720p (1270x720)": 2,
     "below 720p (864x486)": 2,
     "below 720p (320x216)": 1,
     "below 720p (960x720)": 1,
-    "playback failed": 1,
     "below 720p (1080x608)": 1,
+    "below 720p (512x288)": 1,
     "below 720p (256x144)": 2,
     "below 720p (270x480)": 1,
     "below 720p (850x480)": 1,
