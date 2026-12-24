@@ -729,7 +729,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://live.atlanticotelevision.com/hls/hi/1_0/index.m3u8?tkn=3914682603",
+    "playback_url": "https://live.atlanticotelevision.com/hls/hi/1_0/index.m3u8?tkn=1706972231",
     "attempts": 1
   },
   {
@@ -871,7 +871,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8",
+    "playback_url": "https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8",
     "attempts": 1
   },
   {
@@ -892,6 +892,27 @@
     "height": 1080,
     "codec": "h264",
     "playback_url": "https://livestream2.bokradio.co.za/hls/Bok5c_hd720.m3u8",
+    "attempts": 1
+  },
+  {
+    "name": "Botflix News Network",
+    "id": "BotflixNewsNetwork.us",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7a43830dca65e2f4615d8763816619ad3f20b91b3a33a9409d8f9fc0cf1f87c5.webp",
+    "tag": "News",
+    "genre": "",
+    "country": "US",
+    "source": "Broadcast Atlas Official",
+    "url": "https://hls.botflix.tv/bnn/index.m3u8",
+    "epg": "BotflixNewsNetwork.us@HD",
+    "groups": [
+      "USA",
+      "News"
+    ],
+    "result": "passed",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://hls.botflix.tv/bnn/index.m3u8",
     "attempts": 1
   },
   {
@@ -973,7 +994,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cantv.streamguys1.com/cantv/cantv19hls/chunks.m3u8?nimblesessionid=51841189",
+    "playback_url": "https://cantv.streamguys1.com/cantv/cantv19hls/chunks.m3u8?nimblesessionid=52034118",
     "attempts": 1
   },
   {
@@ -993,7 +1014,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cantv.streamguys1.com/cantv/cantv21hls/chunks.m3u8?nimblesessionid=51841187",
+    "playback_url": "https://cantv.streamguys1.com/cantv/cantv21hls/chunks.m3u8?nimblesessionid=52034119",
     "attempts": 1
   },
   {
@@ -1013,7 +1034,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cantv.streamguys1.com/cantv/cantv27hls/chunks.m3u8?nimblesessionid=51841188",
+    "playback_url": "https://cantv.streamguys1.com/cantv/cantv27hls/chunks.m3u8?nimblesessionid=52034120",
     "attempts": 1
   },
   {
@@ -1033,7 +1054,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cantv.streamguys1.com/cantv/cantv36hls/chunks.m3u8?nimblesessionid=51841186",
+    "playback_url": "https://cantv.streamguys1.com/cantv/cantv36hls/chunks.m3u8?nimblesessionid=52034121",
     "attempts": 1
   },
   {
@@ -1053,7 +1074,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
+    "playback_url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/chunklist_b22684298.m3u8",
     "attempts": 1
   },
   {
@@ -1094,26 +1115,6 @@
     "height": 1080,
     "codec": "h264",
     "playback_url": "https://canal.mediaserver.com.co/live/telemorisco.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Canal 9 Cosespu",
-    "id": "Canal9Cosespu.co",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/66725de7e8eab1114ee560a57d76588bac53bc94fcddee561b3539aafd8907b9-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "CO",
-    "source": "Broadcast Atlas Official",
-    "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
-    "epg": "Canal9Cosespu.co@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
     "attempts": 1
   },
   {
@@ -1215,7 +1216,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://mcncdndigital.com/Divya/livestream/main_stream.m3u8?s=52a36270a262eb45ed733443",
+    "playback_url": "https://mcncdndigital.com/Divya/livestream/main_stream.m3u8?s=5e5e761cbaa67756ae16b63d",
     "attempts": 1
   },
   {
@@ -1317,7 +1318,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cdn1.cmbcolombia.tv/bethesda/chunks.m3u8?nimblesessionid=1492510",
+    "playback_url": "https://cdn1.cmbcolombia.tv/bethesda/chunks.m3u8?nimblesessionid=1507053",
     "attempts": 1
   },
   {
@@ -1969,26 +1970,6 @@
     "attempts": 1
   },
   {
-    "name": "FGTV",
-    "id": "FGTV.kr",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b12c41689f765979d86d263d36ef3cd9f7f8b9b50cd1ca4e7c6cb8440613d6f7.png",
-    "tag": "Religious",
-    "genre": "",
-    "country": "KR",
-    "source": "Broadcast Atlas Official",
-    "url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8",
-    "epg": "FGTV.kr@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/chunklist_b1128000.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "FINTECH.TV",
     "id": "FINTECHTV.us",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d4444fe82b324c66ee31250010745a54f735e8a7d7306fc512532efd979e4bfe-256.webp",
@@ -2513,7 +2494,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://stream.ioniantv.gr/ionian/live_abr/ionian/live_1080p/chunks.m3u8?nimblesessionid=16862667",
+    "playback_url": "https://stream.ioniantv.gr/ionian/live_abr/ionian/live_1080p/chunks.m3u8?nimblesessionid=17042041",
     "attempts": 1
   },
   {
@@ -2577,6 +2558,26 @@
     "attempts": 1
   },
   {
+    "name": "Kayi TV",
+    "id": "KayiTV.tr",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/72e8218d8658883770f19c487fe11936ffdfc2207f3425b58eb6b92b477c9a49-256.webp",
+    "tag": "General",
+    "genre": "",
+    "country": "TR",
+    "source": "Broadcast Atlas Official",
+    "url": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8",
+    "epg": "KayiTV.tr@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://mediaserver1.castpin.com/hls/kayitv/1_0/index.m3u8?tkn=3382831701",
+    "attempts": 1
+  },
+  {
     "name": "Kriti TV",
     "id": "KritiTV.gr",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e589fe7df3009b57dc4cbbc584c5a2b74956d3fe67126f282954a44d82bb01fb.png",
@@ -2595,6 +2596,27 @@
     "codec": "h264",
     "playback_url": "https://cretetvlive.siliconweb.com/cretetv/liveabr/cretetv/live_source/chunks.m3u8",
     "attempts": 1
+  },
+  {
+    "name": "KTO",
+    "id": "KTO.fr",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/82edf11bc6fea065376b1ab0dcc2973bd6c07406d5cd2120860680e65e1b4515-256.webp",
+    "tag": "Religious",
+    "genre": "",
+    "country": "FR",
+    "source": "Broadcast Atlas Official",
+    "url": "https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8",
+    "epg": "KTO.fr@SD",
+    "groups": [
+      "France"
+    ],
+    "result": "passed",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/bf40551631f286392ad732d0.m3u8",
+    "attempts": 1,
+    "video_url": "https://livekto.akamaized.net/hls/live/20000018/ktotv/08.m3u8"
   },
   {
     "name": "KTV",
@@ -2716,7 +2738,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://StreamCdnG3-a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/chunklist_b3828000.m3u8",
+    "playback_url": "https://StreamCdnP3-a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/chunklist_b3828000.m3u8",
     "attempts": 1
   },
   {
@@ -2756,7 +2778,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://cdn.vegasplus.us/vegas/lac/chunks.m3u8?nimblesessionid=6813184",
+    "playback_url": "https://cdn.vegasplus.us/vegas/lac/chunks.m3u8?nimblesessionid=6858467",
     "attempts": 1
   },
   {
@@ -2958,29 +2980,9 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/6464c642d36e1459c4b7ca17.m3u8",
+    "playback_url": "https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/3d93df98f7bca6de8e7c83a5.m3u8",
     "attempts": 1,
     "video_url": "https://live.matele.be/hls/video1_stream.m3u8"
-  },
-  {
-    "name": "MegaVision TV",
-    "id": "MegaVisionTV.do",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/814964f0fbfa1330cbb4b8f027935325cd16c5d9727824379c274c95c7a4bc75-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "DO",
-    "source": "Broadcast Atlas Official",
-    "url": "https://server2grupocam.com/megavision/MV/playlist.m3u8",
-    "epg": "MegaVisionTV.do@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://server2grupocam.com/megavision/MV/playlist.m3u8",
-    "attempts": 1
   },
   {
     "name": "Milenial TV",
@@ -3304,7 +3306,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1725900283",
+    "playback_url": "https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1728632014",
     "attempts": 1
   },
   {
@@ -3605,7 +3607,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://live.knou.ac.kr/knou1/live1/chunklist.m3u8?solsessionid=f0d7dab0bfd76835da74524c1ea3c483",
+    "playback_url": "https://live.knou.ac.kr/knou1/live1/chunklist.m3u8?solsessionid=d81769a1b327579f0bd957de6a372816",
     "attempts": 1
   },
   {
@@ -3649,15 +3651,15 @@
     "attempts": 1
   },
   {
-    "name": "Peer TV Alto Adige",
-    "id": "PeerTVAltoAdige.it",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/03b012a3f6a347274396c26d90edce018df06dac50436404ee755e17958d39f7-256.webp",
+    "name": "Peer TV South Tyrol",
+    "id": "PeerTVSouthTyrol.it",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a109cce64432dd5c834d1335bd3b71ac78b51f0e857d49a3f41ab79debbb7a5-256.webp",
     "tag": "Outdoor",
     "genre": "",
     "country": "IT",
     "source": "Broadcast Atlas Official",
-    "url": "https://iptv.peer.biz/live/peertv-it.m3u8",
-    "epg": "PeerTVAltoAdige.it@SD",
+    "url": "https://iptv.peer.biz/live/peertv-en.m3u8",
+    "epg": "PeerTVSouthTyrol.it@SD",
     "groups": [
       "Italy"
     ],
@@ -3665,7 +3667,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://iptv.peer.biz/live/peertv-it.m3u8",
+    "playback_url": "https://iptv.peer.biz/live/peertv-en.m3u8",
     "attempts": 1
   },
   {
@@ -3725,7 +3727,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1359705201",
+    "playback_url": "https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1364090704",
     "attempts": 1
   },
   {
@@ -3745,7 +3747,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/plove/love.smil/chunks.m3u8?nimblesessionid=1359705235",
+    "playback_url": "https://livetv.powerapp.com.tr/plove/love.smil/chunks.m3u8?nimblesessionid=1364090701",
     "attempts": 1
   },
   {
@@ -3765,7 +3767,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1359705233",
+    "playback_url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1364090715",
     "attempts": 1
   },
   {
@@ -3785,7 +3787,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/chunks.m3u8?nimblesessionid=1359705237",
+    "playback_url": "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/chunks.m3u8?nimblesessionid=1364090713",
     "attempts": 1
   },
   {
@@ -3805,7 +3807,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8?nimblesessionid=1359705232",
+    "playback_url": "https://livetv.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8?nimblesessionid=1364090717",
     "attempts": 1
   },
   {
@@ -3825,7 +3827,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/chunks.m3u8?nimblesessionid=1359705301",
+    "playback_url": "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/chunks.m3u8?nimblesessionid=1364090727",
     "attempts": 1
   },
   {
@@ -3845,7 +3847,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1359705299",
+    "playback_url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1364090731",
     "attempts": 1
   },
   {
@@ -3925,27 +3927,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Qmusic",
-    "id": "Qmusic.nl",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b511f8f433b2a41e41203aa05b34f00b4b0f152af18307982f70d0d9626b1732-256.webp",
-    "tag": "Music",
-    "genre": "",
-    "country": "NL",
-    "source": "Broadcast Atlas Official",
-    "url": "https://stream.qmusic.nl/qmusic/videohls.m3u8",
-    "epg": "Qmusic.nl@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://live-streaming.dpgmedia.net/qmusic-nl-escape-room-2026-dqjco9hdqzhtxhkx/index_1080.m3u8",
+    "playback_url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/stream_04/index.m3u8",
     "attempts": 1
   },
   {
@@ -4213,26 +4195,6 @@
     "attempts": 1
   },
   {
-    "name": "RTRTV",
-    "id": "RTRTV.ec",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9421218adadc3ea9f074483699ffe174e3cff29616e8e281e12567b2e9a5db72-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "EC",
-    "source": "Broadcast Atlas Official",
-    "url": "https://tv3ecuador.site/hls/stream/index.m3u8",
-    "epg": "RTRTV.ec@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://tv3ecuador.site/hls/stream/index.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "RTV Drenthe",
     "id": "RTVDrenthe.nl",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eeee17efc611c6fa8f57ee01575ecf52793e0b11e33d2c89f35e5967e5bfb7e1-256.webp",
@@ -4492,7 +4454,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://hls.shift.tv/live/shifttv/live/shifttv_srt_1080p/chunks.m3u8?nimblesessionid=26995901",
+    "playback_url": "https://hls.shift.tv/live/shifttv/live/shifttv_srt_1080p/chunks.m3u8?nimblesessionid=27194116",
     "attempts": 1
   },
   {
@@ -4939,26 +4901,6 @@
     "attempts": 1
   },
   {
-    "name": "Telemotril",
-    "id": "Telemotril.es",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6f915315728a97632c6aa41e2c3b36ce9cf9284c16bc7888e7c236c5f479bfec-256.webp",
-    "tag": "Spain",
-    "genre": "",
-    "country": "ES",
-    "source": "Broadcast Atlas Official",
-    "url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
-    "epg": "Telemotril.es@SD",
-    "groups": [
-      "Spain"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://video.telemotril.com/telemotril-channel-1/index.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "TeleSanDomenico",
     "id": "TeleSanDomenico.it",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0c5e8a6a217aecb37e6056aaf1a60c0073a734b135ff7a437f6fa4d366df65cb.png",
@@ -5140,15 +5082,15 @@
     "attempts": 1
   },
   {
-    "name": "TV Camara",
-    "id": "TVCamara.br",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cbe5f06a0e524051480fa49b45404822ab0aa521d5ebfcb583494bd98b367df5.png",
-    "tag": "Legislative",
+    "name": "Trivu",
+    "id": "Trivu.pe",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/92fb61b0534b9c930e88f73460a54040059aae490febc7ae38513f53bd69c99a-256.webp",
+    "tag": "General",
     "genre": "",
-    "country": "BR",
+    "country": "PE",
     "source": "Broadcast Atlas Official",
-    "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
-    "epg": "TVCamara.br@SD",
+    "url": "https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8",
+    "epg": "Trivu.pe@SD",
     "groups": [
       "International"
     ],
@@ -5156,9 +5098,8 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/373115022f77b290333f6e14.m3u8",
-    "attempts": 1,
-    "video_url": "https://stream3.camara.gov.br/tv1/video1_stream.m3u8"
+    "playback_url": "https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8",
+    "attempts": 1
   },
   {
     "name": "TV Jefimija",
@@ -5363,6 +5304,26 @@
     "attempts": 1
   },
   {
+    "name": "Uncion TV",
+    "id": "UncionTV.us",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6fe2773d2a8f2e7d718e3e35621a1408ee7e41d5c8efab0957cd608e603a83a2.png",
+    "tag": "Religious",
+    "genre": "",
+    "country": "US",
+    "source": "Broadcast Atlas Official",
+    "url": "https://edge.enhdtv.com/unciontv/index.m3u8",
+    "epg": "UncionTV.us@SD",
+    "groups": [
+      "USA"
+    ],
+    "result": "passed",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://edge.enhdtv.com/unciontv/tracks-v1a1/mono.m3u8",
+    "attempts": 1
+  },
+  {
     "name": "UNU TV",
     "id": "UNUTV.md",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c22c444df4eb51cb4285966448542660c5faec743b98e469a7f645e8396f145-256.webp",
@@ -5380,7 +5341,47 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://live.unutv.md/hls/unutv/4_7/index.m3u8?tkn=638642981",
+    "playback_url": "https://live.unutv.md/hls/unutv/4_7/index.m3u8?tkn=2060413242",
+    "attempts": 1
+  },
+  {
+    "name": "Vantage Classic",
+    "id": "VantageClassic.ee",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c1bbc38bbb9b459c1e782a8097ca3926232ac11dea94ae9a77794518ffd59578.png",
+    "tag": "Music",
+    "genre": "",
+    "country": "EE",
+    "source": "Broadcast Atlas Official",
+    "url": "https://hls.vantagetv.ee/vclassic_stream/index.m3u8",
+    "epg": "VantageClassic.ee@HD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://cdn-non-eu.lulzy.eu/vclassic_stream/main_stream.m3u8",
+    "attempts": 1
+  },
+  {
+    "name": "Vantage Dance",
+    "id": "VantageDance.ee",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a5be6b521043128377f24eefc24920a18b729db4f0412a3ea8b5d8fd069d07e1.png",
+    "tag": "Music",
+    "genre": "",
+    "country": "EE",
+    "source": "Broadcast Atlas Official",
+    "url": "https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8",
+    "epg": "VantageDance.ee@HD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8",
     "attempts": 1
   },
   {
@@ -5402,26 +5403,6 @@
     "height": 1080,
     "codec": "h264",
     "playback_url": "https://live.skystream.in/live/vbcthdpza/tracks-v1a1/mono.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Vegas Life TV",
-    "id": "VegasLifeTV.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/512e222d7a51aba96b07641274959894343d504b2282876dd152fc9f6b7f5483.png",
-    "tag": "General",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8",
-    "epg": "VegasLifeTV.us@HD",
-    "groups": [
-      "USA"
-    ],
-    "result": "passed",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://cdn.vegasplus.us/vegas/vltv/chunks.m3u8?nimblesessionid=6813252",
     "attempts": 1
   },
   {
@@ -5877,27 +5858,6 @@
     "video_url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr_720.m3u8"
   },
   {
-    "name": "24 Horas Canarias",
-    "id": "24HorasCanarias.es",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp",
-    "tag": "News",
-    "genre": "",
-    "country": "ES",
-    "source": "Broadcast Atlas Official",
-    "url": "https://ztnr.rtve.es/ztnr/5473142.m3u8",
-    "epg": "24HorasCanarias.es@SD",
-    "groups": [
-      "Spain",
-      "News"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_720.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "24 Horas Catalunya",
     "id": "24HorasCatalunya.es",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7b6ec128f0bccd13a2ff45f5c69d4197e983f48a8f228f45d24a4e75e84f7f25-256.webp",
@@ -6223,7 +6183,27 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live.agrotv.md/hls/agrotv/4_6/index.m3u8?tkn=2086883094",
+    "playback_url": "https://live.agrotv.md/hls/agrotv/4_6/index.m3u8?tkn=1647168512",
+    "attempts": 1
+  },
+  {
+    "name": "Air Connect TV",
+    "id": "AirConnectTV.fr",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7db030dd58c7173f02b28e3623de5c796ec48a48a153e779d7f508fda8d3673d-256.webp",
+    "tag": "Music",
+    "genre": "",
+    "country": "FR",
+    "source": "Broadcast Atlas Official",
+    "url": "https://tv.airconnectradio.com/live.m3u8",
+    "epg": "AirConnectTV.fr@SD",
+    "groups": [
+      "France"
+    ],
+    "result": "passed",
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "playback_url": "https://tv.airconnectradio.com/live.m3u8",
     "attempts": 1
   },
   {
@@ -6265,26 +6245,6 @@
     "height": 720,
     "codec": "h264",
     "playback_url": "https://tv.alterna.ar/web/live.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Amenuveve TV",
-    "id": "AmenuveveTV.gh",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/422cc6e727abf71dde52196fd550d6e548f9c0399a81eaa73bc92a9a93ae2d2d.png",
-    "tag": "Religious",
-    "genre": "",
-    "country": "GH",
-    "source": "Broadcast Atlas Official",
-    "url": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8",
-    "epg": "AmenuveveTV.gh@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://playtv4k.live/live/amenuveve_tv/stream.m3u8",
     "attempts": 1
   },
   {
@@ -6546,7 +6506,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://alfa.betheltv.tv/srt/3_abr/srt/3_source/chunks.m3u8?nimblesessionid=224352764",
+    "playback_url": "https://alfa.betheltv.tv/srt/3_abr/srt/3_source/chunks.m3u8?nimblesessionid=224818592",
     "attempts": 1
   },
   {
@@ -6566,7 +6526,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/33788805.m3u8",
+    "playback_url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/59480112.m3u8",
     "attempts": 1
   },
   {
@@ -6586,7 +6546,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live.busuioctv.md/hls/busuioctv/4_6/index.m3u8?tkn=4017202848",
+    "playback_url": "https://live.busuioctv.md/hls/busuioctv/4_6/index.m3u8?tkn=2743538101",
     "attempts": 1
   },
   {
@@ -6670,6 +6630,26 @@
     "attempts": 1
   },
   {
+    "name": "Canal 9 Cosespu",
+    "id": "Canal9Cosespu.co",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/66725de7e8eab1114ee560a57d76588bac53bc94fcddee561b3539aafd8907b9-256.webp",
+    "tag": "General",
+    "genre": "",
+    "country": "CO",
+    "source": "Broadcast Atlas Official",
+    "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+    "epg": "Canal9Cosespu.co@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "playback_url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+    "attempts": 1
+  },
+  {
     "name": "Canal Cine Dios",
     "id": "CanalCineDios.co",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a931ecad87f259b978c65bb22cf8d0d1c6f37866542355d97ed140eddc9d5a6e-256.webp",
@@ -6749,27 +6729,6 @@
     "height": 720,
     "codec": "h264",
     "playback_url": "https://canal.mediaserver.com.co/live/oracionconson.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Canal Pulpo TV",
-    "id": "CanalPulpoTV.ar",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2cd06e0210fe84f308edceaac21f602f3ebd0ba5e74a25b41413fe8414ab925a-256.webp",
-    "tag": "Entertainment",
-    "genre": "",
-    "country": "AR",
-    "source": "Broadcast Atlas Official",
-    "url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
-    "epg": "CanalPulpoTV.ar@SD",
-    "groups": [
-      "International",
-      "Entertainment"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8",
     "attempts": 1
   },
   {
@@ -7211,7 +7170,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://mia02.edge.sincerecloud.stream/live_v1/hlsts/H3T-jyreMecZtwn0Xtssbw/1798045317/CWDCTV_720/index.m3u8?output=actMdyoE",
+    "playback_url": "https://mia02.edge.sincerecloud.stream/live_v1/hlsts/DQaWJpH_O20Xo-Sn2MZJJw/1798131690/CWDCTV_720/index.m3u8?output=actMdyoE",
     "attempts": 1
   },
   {
@@ -7251,7 +7210,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://barf.err.ee/live/etv-kval2/index.m3u8?id=75826910959837",
+    "playback_url": "https://lonestarr.err.ee/live/etv-kval2/index.m3u8?id=52266297843222",
     "attempts": 1
   },
   {
@@ -7272,7 +7231,27 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://barf.err.ee/live/etv2-kval2/index.m3u8?id=17376916186250",
+    "playback_url": "https://lonestarr.err.ee/live/etv2-kval2/index.m3u8?id=56946485352771",
+    "attempts": 1
+  },
+  {
+    "name": "FGTV",
+    "id": "FGTV.kr",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b12c41689f765979d86d263d36ef3cd9f7f8b9b50cd1ca4e7c6cb8440613d6f7.png",
+    "tag": "Religious",
+    "genre": "",
+    "country": "KR",
+    "source": "Broadcast Atlas Official",
+    "url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8",
+    "epg": "FGTV.kr@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "playback_url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/chunklist_b1128000.m3u8",
     "attempts": 1
   },
   {
@@ -7292,7 +7271,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live.fieritv.com/hls/fieritv/1_2/index.m3u8?tkn=449211943",
+    "playback_url": "https://live.fieritv.com/hls/fieritv/1_2/index.m3u8?tkn=476891322",
     "attempts": 1
   },
   {
@@ -7458,7 +7437,7 @@
     "height": 720,
     "codec": "h264",
     "playback_url": "https://cdn.thhp.vn/live/285c1421f29d05045909836b37313898e2f/chunklist.m3u8",
-    "attempts": 2
+    "attempts": 1
   },
   {
     "name": "Harvest TV",
@@ -7521,26 +7500,6 @@
     "attempts": 1
   },
   {
-    "name": "HLDH-DTV",
-    "id": "HLDHDTV.kr",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b0d819ab1f36dc1dd49d9d415bb258ba04c79acc9b230e87404c4629f06437fd-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "KR",
-    "source": "Broadcast Atlas Official",
-    "url": "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8",
-    "epg": "HLDHDTV.kr@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "HLDP-DTV",
     "id": "HLDPDTV.kr",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c3179707e7457457f40e9f6ceb21e5fd1b042a78386a061702ef390e77556c50-256.webp",
@@ -7557,7 +7516,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://stream.ubc.co.kr/hls/ubctvstream/1_2/index.m3u8?tkn=3256980992",
+    "playback_url": "https://stream.ubc.co.kr/hls/ubctvstream/1_2/index.m3u8?tkn=1650457941",
     "attempts": 1
   },
   {
@@ -7577,7 +7536,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://media.jibs.co.kr/stream/1_2000_152299/index.m3u8",
+    "playback_url": "https://media.jibs.co.kr/stream/1_2000_152326/index.m3u8",
     "attempts": 1
   },
   {
@@ -7782,7 +7741,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8?tkn=4247350226",
+    "playback_url": "https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8?tkn=3283952237",
     "attempts": 1
   },
   {
@@ -7922,7 +7881,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://content-ausw2-up-2.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec/d.m3u8?pbs=89c814166c2544ba95f9433d580c4f59",
+    "playback_url": "https://content-ause1-up-2.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec/d.m3u8?pbs=0ba68e30a92143c898abdea0b177909c",
     "attempts": 1
   },
   {
@@ -7943,48 +7902,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://StreamCdnP2-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/chunklist_b1128000.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "La 2",
-    "id": "La2.es",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d7866e6b528d35df9b4b19af5909104fe93012e1ee31a2a34c690e06db0b382d.svg",
-    "tag": "Public",
-    "genre": "",
-    "country": "ES",
-    "source": "Broadcast Atlas Official",
-    "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-    "epg": "La2.es@SD",
-    "groups": [
-      "Spain"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/eace7e0958efc6ffe3653d0c.m3u8",
-    "attempts": 1,
-    "video_url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_720.m3u8"
-  },
-  {
-    "name": "La 2 Canarias",
-    "id": "La2Canarias.es",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/95df3ed0923b9fa4bbb6920e69c2a8d4de0f665d2bf439b5ba2deff093c092e5-256.webp",
-    "tag": "Public",
-    "genre": "",
-    "country": "ES",
-    "source": "Broadcast Atlas Official",
-    "url": "https://ztnr.rtve.es/ztnr/5468585.m3u8",
-    "epg": "La2Canarias.es@SD",
-    "groups": [
-      "Spain"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://rtvelivestream.rtve.es/rtvesec/can/la2_can_main_720.m3u8",
+    "playback_url": "https://StreamCdnG7-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/chunklist_b1128000.m3u8",
     "attempts": 1
   },
   {
@@ -8005,7 +7923,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://StreamCdnG4-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8",
+    "playback_url": "https://StreamCdnG18-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8",
     "attempts": 1
   },
   {
@@ -8230,7 +8148,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://streamcdne3-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/chunklist_b3200000.m3u8",
+    "playback_url": "https://streamcdne2-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/chunklist_b3200000.m3u8",
     "attempts": 1
   },
   {
@@ -8633,7 +8551,27 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8?nimblesessionid=4996295770",
+    "playback_url": "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8?nimblesessionid=5007549900",
+    "attempts": 1
+  },
+  {
+    "name": "Onda Algeciras",
+    "id": "OndaAlgeciras.es",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a58f8b1df97297c31fb5c453cf2147d3de676669ff8f7cd52ce13b453aaee1f0-256.webp",
+    "tag": "General",
+    "genre": "",
+    "country": "ES",
+    "source": "Broadcast Atlas Official",
+    "url": "https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8",
+    "epg": "OndaAlgeciras.es@SD",
+    "groups": [
+      "Spain"
+    ],
+    "result": "passed",
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "playback_url": "https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8",
     "attempts": 1
   },
   {
@@ -8796,6 +8734,26 @@
     "height": 720,
     "codec": "h264",
     "playback_url": "https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8",
+    "attempts": 1
+  },
+  {
+    "name": "Qmusic",
+    "id": "Qmusic.nl",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b511f8f433b2a41e41203aa05b34f00b4b0f152af18307982f70d0d9626b1732-256.webp",
+    "tag": "Music",
+    "genre": "",
+    "country": "NL",
+    "source": "Broadcast Atlas Official",
+    "url": "https://stream.qmusic.nl/qmusic/videohls.m3u8",
+    "epg": "Qmusic.nl@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "playback_url": "https://live-streaming.dpgmedia.net/qmusic-nl-srt-y1xf5lha3ebd4eaq0tcup2rm6umy7/index_720.m3u8",
     "attempts": 1
   },
   {
@@ -8979,26 +8937,6 @@
     "attempts": 1
   },
   {
-    "name": "Retro vision TV",
-    "id": "RetrovisionTV.do",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0e265928ef3b03b2088c88edccbde04267bc28832f22a46143265304ab74ae74-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "DO",
-    "source": "Broadcast Atlas Official",
-    "url": "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8",
-    "epg": "RetrovisionTV.do@HD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "Riddim & Hope TV",
     "id": "RiddimHopeTV.tt",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/446f1f214e89b96697b186c26d1d883770db7fdea87b3cd666b7baa91c4a22b7-256.webp",
@@ -9100,26 +9038,6 @@
     "attempts": 1
   },
   {
-    "name": "RTRS plus",
-    "id": "RTRSplus.ba",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/57fcbf0ed706f1a7c802aef03a106fd7ebb7b0164fbe55903e238a16db8ff167-256.webp",
-    "tag": "Bosnia and Herzegovina",
-    "genre": "",
-    "country": "BA",
-    "source": "Broadcast Atlas Official",
-    "url": "https://pluslive.rtrs.tv/plus/plus/playlist.m3u8",
-    "epg": "RTRSplus.ba@SD",
-    "groups": [
-      "Bosnia and Herzegovina"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://pluslive.rtrs.tv/plus/plus/playlist.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "RTRS TV",
     "id": "RTRSTV.ba",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/41c73f1ca27e7892564a195bf8e6485c782818196e996bcf536cd96a8bbbb1a1-256.webp",
@@ -9177,26 +9095,6 @@
     "height": 720,
     "codec": "h264",
     "playback_url": "https://live.salira.tv/p/3870/hybrid/play.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "SBTV",
-    "id": "SBTV.hr",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/104f425ab4ecc708984973e83a513225e8ba310905f42fefc6f6d7627e304741-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "HR",
-    "source": "Broadcast Atlas Official",
-    "url": "https://live.leveex.hr/hls/live.m3u8",
-    "epg": "SBTV.hr@SD",
-    "groups": [
-      "Croatia"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://live.leveex.hr/hls/live.m3u8",
     "attempts": 1
   },
   {
@@ -9462,6 +9360,26 @@
     "attempts": 1
   },
   {
+    "name": "Telebolivar",
+    "id": "Telebolivar.co",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2a7e5398296def7bc402b4848af501db6101067642165d041a480e401cc0049e.png",
+    "tag": "General",
+    "genre": "",
+    "country": "CO",
+    "source": "Broadcast Atlas Official",
+    "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+    "epg": "Telebolivar.co@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "passed",
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "playback_url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
+    "attempts": 1
+  },
+  {
     "name": "Television Espoir 47",
     "id": "TelevisionEspoir47.tg",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1cb69fc24b942d4a1c47216e56ada9284caf6557246e2f67118dfbcd4f90e433-256.webp",
@@ -9522,24 +9440,24 @@
     "attempts": 1
   },
   {
-    "name": "TJK TV",
-    "id": "TJKTV.tr",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a31ec4548a7ce3e1f3b0e3937bbd34a60ad3e28e21c0ea3c53c6caa3a94cc078.png",
-    "tag": "Sports",
+    "name": "TNP News",
+    "id": "TNPNews.in",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/34a680a989ae2ff048a1fcfad15b08a106b51f11e9e982152785b292d30fc0f0-256.webp",
+    "tag": "News",
     "genre": "",
-    "country": "TR",
+    "country": "IN",
     "source": "Broadcast Atlas Official",
-    "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-    "epg": "TJKTV.tr@SD",
+    "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
+    "epg": "TNPNews.in@SD",
     "groups": [
       "International",
-      "Sports"
+      "News"
     ],
     "result": "passed",
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://tjktv-live.tjk.org/tjktv_720p.m3u8",
+    "playback_url": "https://server.thelegitpro.in/tnpnews/tnpnews/tracks-v1a1/mono.m3u8",
     "attempts": 1
   },
   {
@@ -9561,26 +9479,6 @@
     "height": 720,
     "codec": "h264",
     "playback_url": "https://live.topnews.co.th/hls/topnews_a_720.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Trishul Broadcasting Network",
-    "id": "TrishulBroadcastingNetwork.sr",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2be0b56901eea1d970156af9cc75bca5eb5421fdbb5b56c5ea7d631772e79743.jpg",
-    "tag": "Culture",
-    "genre": "",
-    "country": "SR",
-    "source": "Broadcast Atlas Official",
-    "url": "https://live.suricloud.com/hls/tbntv/index.m3u8",
-    "epg": "TrishulBroadcastingNetwork.sr@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://live.suricloud.com/hls/tbntv/1/index.m3u8?tkn=3584308541",
     "attempts": 1
   },
   {
@@ -9620,7 +9518,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://cdn1.cef-technology.com/stream_web/turistik/chunks.m3u8?nimblesessionid=79886184",
+    "playback_url": "https://cdn1.cef-technology.com/stream_web/turistik/chunks.m3u8?nimblesessionid=80032774",
     "attempts": 1
   },
   {
@@ -9783,7 +9681,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://janus-tv-ply.senado.cl/playlist/stream.m3u8?s=hd&t=&id=2c2df663-1415-df4c-b031-2c4326b4b28b&q=1&d=u",
+    "playback_url": "https://janus-tv-ply.senado.cl/playlist/stream.m3u8?s=hd&t=&id=6ab39931-3dcb-62ab-c31d-884c9d9a227e&q=1&d=u",
     "attempts": 1
   },
   {
@@ -9888,26 +9786,6 @@
     "attempts": 1
   },
   {
-    "name": "Uncion TV",
-    "id": "UncionTV.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6fe2773d2a8f2e7d718e3e35621a1408ee7e41d5c8efab0957cd608e603a83a2.png",
-    "tag": "Religious",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://edge.enhdtv.com/unciontv/index.m3u8",
-    "epg": "UncionTV.us@SD",
-    "groups": [
-      "USA"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://edge.enhdtv.com/unciontv/tracks-v1a1/mono.m3u8",
-    "attempts": 1
-  },
-  {
     "name": "Unife TV",
     "id": "UnifeTV.ar",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/524020ad2d07f9e0a2a9809cc8948fe2c1469b1891151c30e4ef394a1ffe01d7-256.webp",
@@ -9968,43 +9846,23 @@
     "attempts": 1
   },
   {
-    "name": "Vantage Classic",
-    "id": "VantageClassic.ee",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c1bbc38bbb9b459c1e782a8097ca3926232ac11dea94ae9a77794518ffd59578.png",
-    "tag": "Music",
+    "name": "Vegas Life TV",
+    "id": "VegasLifeTV.us",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/512e222d7a51aba96b07641274959894343d504b2282876dd152fc9f6b7f5483.png",
+    "tag": "General",
     "genre": "",
-    "country": "EE",
+    "country": "US",
     "source": "Broadcast Atlas Official",
-    "url": "https://hls.vantagetv.ee/vclassic_stream/index.m3u8",
-    "epg": "VantageClassic.ee@HD",
+    "url": "https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8",
+    "epg": "VegasLifeTV.us@HD",
     "groups": [
-      "International"
+      "USA"
     ],
     "result": "passed",
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://cdn-non-eu.lulzy.eu/vclassic_stream/main_stream.m3u8",
-    "attempts": 1
-  },
-  {
-    "name": "Vantage Dance",
-    "id": "VantageDance.ee",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a5be6b521043128377f24eefc24920a18b729db4f0412a3ea8b5d8fd069d07e1.png",
-    "tag": "Music",
-    "genre": "",
-    "country": "EE",
-    "source": "Broadcast Atlas Official",
-    "url": "https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8",
-    "epg": "VantageDance.ee@HD",
-    "groups": [
-      "International"
-    ],
-    "result": "passed",
-    "width": 1280,
-    "height": 720,
-    "codec": "h264",
-    "playback_url": "https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8",
+    "playback_url": "https://cdn.vegasplus.us/vegas/vltv/chunks.m3u8?nimblesessionid=6858552",
     "attempts": 1
   },
   {

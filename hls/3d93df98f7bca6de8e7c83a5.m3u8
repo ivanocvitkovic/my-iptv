@@ -1,5 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:4
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://live.matele.be/hls/audio2_stream.m3u8"
-#EXT-X-STREAM-INF:BANDWIDTH=1373622,AUDIO="audio"
+#EXT-X-STREAM-INF:BANDWIDTH=1384906,AUDIO="audio"
 https://live.matele.be/hls/video1_stream.m3u8
