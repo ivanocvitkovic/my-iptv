@@ -1,5 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:4
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://stream3.camara.gov.br/tv1/audio2_stream.m3u8"
-#EXT-X-STREAM-INF:BANDWIDTH=2875256,AUDIO="audio"
+#EXT-X-STREAM-INF:BANDWIDTH=2623135,AUDIO="audio"
 https://stream3.camara.gov.br/tv1/video1_stream.m3u8

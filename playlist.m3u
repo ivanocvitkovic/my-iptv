@@ -1,14 +1,12 @@
 #EXTM3U url-tvg="https://broadcastatlas.com/guide.xml" x-tvg-url="https://broadcastatlas.com/guide.xml"
 #EXTINF:-1 tvg-id="RTVBN.ba" tvg-name="BN TV" group-title="Bosnia and Herzegovina",BN TV
 https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8
-#EXTINF:-1 tvg-id="RTRSTV.ba@SD" tvg-name="RTRS TV" group-title="Bosnia and Herzegovina" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/41c73f1ca27e7892564a195bf8e6485c782818196e996bcf536cd96a8bbbb1a1-256.webp",RTRS TV
-https://uzivo.rtrs.tv/tv/live/index.m3u8
 #EXTINF:-1 tvg-id="DiadoraTV.hr" tvg-name="Diadora TV" group-title="Croatia",Diadora TV
 https://diadoratv.stream:443/live/diadora/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTV.hr@SD" tvg-name="SBTV" group-title="Croatia" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/104f425ab4ecc708984973e83a513225e8ba310905f42fefc6f6d7627e304741-256.webp",SBTV
 https://live.leveex.hr/hls/live.m3u8
 #EXTINF:-1 tvg-id="ShiftTV.hr@SD" tvg-name="Shift TV" group-title="Croatia" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8b7673abb737803380cc555ec83c697daa5f211f16902d8f15fc9dbb9b85c108.png",Shift TV
-https://hls.shift.tv/live/shifttv/live/shifttv_srt_1080p/chunks.m3u8?nimblesessionid=27397359
+https://hls.shift.tv/live/shifttv/live/shifttv_srt_1080p/chunks.m3u8?nimblesessionid=27592380
 #EXTINF:-1 tvg-id="STV.hr" tvg-name="STV" group-title="Croatia",STV
 http://89.201.163.244:8080/hls/hdmi.m3u8
 #EXTINF:-1 tvg-id="TVJadran.hr@SD" tvg-name="TV Jadran" group-title="Croatia" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45c2a6dd4846607819cf95aba2dd7e12620b1954cd0a0b0ca62562c3a0c953a4.png",TV Jadran
@@ -82,7 +80,7 @@ https://jmc-live.ercdn.net/amutv/amutv_720p.m3u8
 #EXTINF:-1 tvg-id="BloombergOriginals.us@US" tvg-name="Bloomberg Originals" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7e311b57fd90625773db9f2336d8ae3bb702cbe34cab55eb0b9c8f5ce5a94152-256.webp",Bloomberg Originals
 https://live-qt-primary.global.ssl.fastly.net/qt/Channel-QT-TX-AWS-virginia-2/Source-QT-10M-2-sn9jy9-BP-07-02-oNnPi5xc6sq_live.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-name="Bloomberg TV — +" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1899b2c4669f70f0a4178da40b4bdc5ead1b4a7dcb559c15e4707d29388ac532-256.webp",Bloomberg TV — +
-https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
+https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
 #EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-name="Botflix News Network" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7a43830dca65e2f4615d8763816619ad3f20b91b3a33a9409d8f9fc0cf1f87c5.webp",Botflix News Network
 https://hls.botflix.tv/bnn/index.m3u8
 #EXTINF:-1 tvg-id="BotflixRadioo.us@HD" tvg-name="Botflix Radioo" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7a43830dca65e2f4615d8763816619ad3f20b91b3a33a9409d8f9fc0cf1f87c5.webp",Botflix Radioo
@@ -90,13 +88,13 @@ https://hls.botflix.tv/radioo/stream.m3u8
 #EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-name="Botflix TV" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7a43830dca65e2f4615d8763816619ad3f20b91b3a33a9409d8f9fc0cf1f87c5.webp",Botflix TV
 https://hls.botflix.tv/tv/stream.m3u8
 #EXTINF:-1 tvg-id="CANTV19.us@SD" tvg-name="CAN TV19" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1e3c028231a33efd956a408917ee481b61b56d788413f84e5c8671b087d4c68e-256.webp",CAN TV19
-https://cantv.streamguys1.com/cantv/cantv19hls/chunks.m3u8?nimblesessionid=52229550
+https://cantv.streamguys1.com/cantv/cantv19hls/chunks.m3u8?nimblesessionid=52419891
 #EXTINF:-1 tvg-id="CANTV21.us@SD" tvg-name="CAN TV21" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4319d956cade9ba741854fe1de88fd719d99609c879ac405db1866c66819369d-256.webp",CAN TV21
-https://cantv.streamguys1.com/cantv/cantv21hls/chunks.m3u8?nimblesessionid=52229552
+https://cantv.streamguys1.com/cantv/cantv21hls/chunks.m3u8?nimblesessionid=52419894
 #EXTINF:-1 tvg-id="CANTV27.us@SD" tvg-name="CAN TV27" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b1752400c130b37c4364984eb678306c216345e3ac97f7ac3900fb9bd7a7b81f-256.webp",CAN TV27
-https://cantv.streamguys1.com/cantv/cantv27hls/chunks.m3u8?nimblesessionid=52229549
+https://cantv.streamguys1.com/cantv/cantv27hls/chunks.m3u8?nimblesessionid=52419892
 #EXTINF:-1 tvg-id="CANTV36.us@SD" tvg-name="CAN TV36" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b1752400c130b37c4364984eb678306c216345e3ac97f7ac3900fb9bd7a7b81f-256.webp",CAN TV36
-https://cantv.streamguys1.com/cantv/cantv36hls/chunks.m3u8?nimblesessionid=52229551
+https://cantv.streamguys1.com/cantv/cantv36hls/chunks.m3u8?nimblesessionid=52419893
 #EXTINF:-1 tvg-id="CartoonCartoons.us@SD" tvg-name="Cartoon Cartoons" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/09acd859c81966bb7e0e0cdee7ebd8e236e9098129404d5923b069c89619b633-256.webp",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-name="CBS News 24/7" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ff283ee2b720ed128da7fbf74fc1d86be3fad3b243662418c4b73a3e8dee2655-256.webp",CBS News 24/7
@@ -118,7 +116,7 @@ https://247wlive.foxweather.com/stream/index_1280x720.m3u8
 #EXTINF:-1 tvg-id="GanjeHozourTV.us@SD" tvg-name="Ganj e Hozour TV" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e0c9ab020387c610ea1330738c453f7fe19e2ee084e3da7598c80a4f6387f8d6-256.webp",Ganj e Hozour TV
 https://media.parvizshahbazi.com/ganjehozour/Main_tv/chunks.m3u8
 #EXTINF:-1 tvg-id="KNXVTV611.us@HD" tvg-name="KNXV-TV 61.1" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/018ee53d0071a38b5626e9871a3abffe98dc6fa397056862feca934f9cb82a5c-256.webp",KNXV-TV 61.1
-https://content-ause1-up-2.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec/d.m3u8?pbs=fb298e538c0a4acbb71f527a03d4a373
+https://content-ause1-up-2.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec/d.m3u8?pbs=7ad8bf4f697c4d388642c50832760095
 #EXTINF:-1 tvg-id="LindellTV.us@SD" tvg-name="Lindell TV" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/009c4d8cca62db52253d38964f5d5971804ce878f6e2fa0532dfbfd7acf65887-256.webp",Lindell TV
 https://stream.vocl.com/hls/lindelltv/index.m3u8
 #EXTINF:-1 tvg-id="LIVExLIVE.us@SD" tvg-name="LIVExLIVE" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/de29eb3b40bb6fa24194249a451a0f61b5b91abd028b555f90747ca387628bf8-256.webp",LIVExLIVE
@@ -164,7 +162,7 @@ https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/Clouditize-Str
 #EXTINF:-1 tvg-id="UncionTV.us@SD" tvg-name="Uncion TV" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6fe2773d2a8f2e7d718e3e35621a1408ee7e41d5c8efab0957cd608e603a83a2.png",Uncion TV
 https://edge.enhdtv.com/unciontv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="VegasLifeTV.us@HD" tvg-name="Vegas Life TV" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/512e222d7a51aba96b07641274959894343d504b2282876dd152fc9f6b7f5483.png",Vegas Life TV
-https://cdn.vegasplus.us/vegas/vltv/chunks.m3u8?nimblesessionid=6905368
+https://cdn.vegasplus.us/vegas/vltv/chunks.m3u8?nimblesessionid=6951483
 #EXTINF:-1 tvg-id="VelayatTVNetwork.us@SD" tvg-name="Velayat TV Network" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6d8ba9864519425bb59f80ee101123a31a83f0e94e7d6282adb99130e6955546-256.webp",Velayat TV Network
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="VoATVPersian.us@SD" tvg-name="VoA TV Persian" group-title="USA" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/41a0fa81cabfd5867c7c7d815c6ea2dfacc0c6ddab629ca39079bdc1b79508de.png",VoA TV Persian
@@ -220,7 +218,7 @@ https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/bf40551631f286
 #EXTINF:-1 tvg-id="LeFigaroTVIledeFrance.fr@SD" tvg-name="Le Figaro TV Ile-de-France" group-title="France" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b4c6aea86774a1b8334efe4cc0bbdda312c7d9b8705ad0f87d3052f15791790d-256.webp",Le Figaro TV Ile-de-France
 https://live.freecaster.com/figaro-tv/9f009882-7fd6-42d3-815b-da92609bc16e/9f009882-7fd6-42d3-815b-da92609bc16e.isml/9f009882-7fd6-42d3-815b-da92609bc16e-audio_fre=96000-video=3500000.m3u8
 #EXTINF:-1 tvg-id="zenith.fr@HD" tvg-name="zenith" group-title="France" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8ff1bb62e3fc716b10503d7effa2bf166e73f76dfe981cb370ac2ee034c66061-256.webp",zenith
-https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/ecb3cf02dc7a9873fc851661.m3u8
+https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/c99824b71af6393751f290da.m3u8
 #EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-name="A2i TV" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/283baa80b03a31165e8b2426a6d8cab2550d210d2a98b9d2fe76d5dc65a68de2-256.webp",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="AltoAdigeTV.it@SD" tvg-name="AltoAdige TV" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0b4c1253ba97bd708e3b554e160e4e847729e187ffde2fc6d77c7d2079284bb8-256.webp",AltoAdige TV
@@ -228,13 +226,15 @@ https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="EsperiaTV.it@SD" tvg-name="Esperia TV" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/81be8e0ff28cadfedf6ffbd07215331b6c2ff8f8ead017db2284b9442173f68f-256.webp",Esperia TV
 https://59d7d6f47d7fc.streamlock.net/esperiatv/esperiatv/playlist.m3u8
 #EXTINF:-1 tvg-id="LaltroCorriereTV.it@SD" tvg-name="L'altro Corriere TV" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/331762bf2671beccb5c992d853a3057a9c7bd1e50795425f1a479b69ec135d81-256.webp",L'altro Corriere TV
-https://StreamCdnP2-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/chunklist_b1128000.m3u8
+https://StreamCdnB1-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/chunklist_b1128000.m3u8
 #EXTINF:-1 tvg-id="LaCNews24.it@SD" tvg-name="LaC News 24" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/05ad8bc1031a2cf46a716714becaa0d105d861cb5ed02e1afb30a0399751f0f0-256.webp",LaC News 24
-https://StreamCdnB1-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8
+https://StreamCdnG18-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8
 #EXTINF:-1 tvg-id="LiraTV.it@SD" tvg-name="Lira TV" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/92846b9556dae9afe937721ed89eef434bf50789b1b62ea6206b42e49bb1b0ad.jpg",Lira TV
 https://StreamCdnP3-a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/chunklist_b3828000.m3u8
 #EXTINF:-1 tvg-id="ParolediVita.it@SD" tvg-name="Parole di Vita" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a186d39882220e46d63824a3567dfe427d619cca93d7a24a15bf295c1e8d2248-256.webp",Parole di Vita
 https://stream.paroledivita.org/pdv/live/stream_0.m3u8
+#EXTINF:-1 tvg-id="PeerTVAltoAdige.it@SD" tvg-name="Peer TV Alto Adige" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/03b012a3f6a347274396c26d90edce018df06dac50436404ee755e17958d39f7-256.webp",Peer TV Alto Adige
+https://iptv.peer.biz/live/peertv-it.m3u8
 #EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-name="Peer TV South Tyrol" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a109cce64432dd5c834d1335bd3b71ac78b51f0e857d49a3f41ab79debbb7a5-256.webp",Peer TV South Tyrol
 https://iptv.peer.biz/live/peertv-en.m3u8
 #EXTINF:-1 tvg-id="SuperSix.it@SD" tvg-name="Super Six" group-title="Italy" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e810288b8ffc1ed1183300860e398f1c03d7a7b8fc2ff2c8122a59cdbfb28224-256.webp",Super Six
@@ -254,7 +254,7 @@ https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
 #EXTINF:-1 tvg-id="AlacantiTV.es@SD" tvg-name="Alacanti TV" group-title="Spain" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/75d5702da7549799d23635d9c8ae6bd22d404efd12f383842400b8eda7d4d030.png",Alacanti TV
 https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
 #EXTINF:-1 tvg-id="AtlanticoTelevision.es@HD" tvg-name="Atlantico Television" group-title="Spain" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8013bdc29acae9bd1dd7724bef801e2b3351948346ac771e2964599e82b03a57-256.webp",Atlantico Television
-https://live.atlanticotelevision.com/hls/hi/1_0/index.m3u8?tkn=4004860753
+https://live.atlanticotelevision.com/hls/hi/1_0/index.m3u8?tkn=2993620238
 #EXTINF:-1 tvg-id="Canal56Castellon.es@SD" tvg-name="Canal 56 Castellon" group-title="Spain" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/81214972dc31a3622a9c1f83e163bd816ff509a3b5e2378db38362c614073a93.png",Canal 56 Castellon
 https://videos.canal56.com/directe/stream/index.m3u8
 #EXTINF:-1 tvg-id="CanalDonana.es@SD" tvg-name="Canal Donana" group-title="Spain" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/662ca2a61f16bc771b5ebaecb712948fbdf329a3743b6c681f111ad3ab843272-256.webp",Canal Donana
@@ -318,7 +318,7 @@ https://hls.afintl.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AgroTV.bg@SD" tvg-name="Agro TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d6bfa332c30103be8220dcde06e60a48b9361a8c6520473fcd545393bbdf90f7-256.webp",Agro TV
 https://restr2.bgtv.bg/agro/hls/agro.m3u8
 #EXTINF:-1 tvg-id="AgroTVMoldova.md@SD" tvg-name="Agro TV Moldova" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7bb41dea598c0ec222f55289ccca8c864d45a162fcbba4a4352a9e9868727854-256.webp",Agro TV Moldova
-https://live.agrotv.md/hls/agrotv/4_6/index.m3u8?tkn=2699790300
+https://live.agrotv.md/hls/agrotv/4_6/index.m3u8?tkn=4069113667
 #EXTINF:-1 tvg-id="AlArabiyaBusiness.ae@SD" tvg-name="Al Arabiya Business" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/674298fd6b64339e909b2797c73dda28a1444921a2be0050157df4313a01d673-256.webp",Al Arabiya Business
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/alarabiapublish/aswaaq_source/chunks.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" tvg-name="Al Arabiya Programs" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e96f32beb970a61a80c490ada51788eb37eb9175de165b66f3cd0377de9e2eed-256.webp",Al Arabiya Programs
@@ -329,6 +329,8 @@ https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/chunklist_b3128000.m3u8
 https://streaming.najah.edu:8443/hls/AlNajah_fullhd.m3u8
 #EXTINF:-1 tvg-id="AlShallalTV.ae@SD" tvg-name="Al Shallal TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f41568e869e5ed8ef7771aef78c7ea03469bc1abeadfb513c113d827b8feb123.png",Al Shallal TV
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-id="AlAimmaTV.iq@SD" tvg-name="Al-Aimma TV" group-title="International" tvg-logo="https://alaimma.tv/alaimma-logo.png",Al-Aimma TV
+https://hugh.cdn.rumble.cloud/live/t5qc33px/live-hls/89l1-7vui/chunklist_i1_DVR.m3u8
 #EXTINF:-1 tvg-id="AlManar.lb@SD" tvg-name="Al-Manar" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d738b2de50fda58b024c67e50e875134c3df4215e7296ec483bb7c2b993840f1.png",Al-Manar
 https://edge.fastpublish.me/live/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AlabbassiaTV.iq@HD" tvg-name="Alabbassia TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a283442ef084029540e30b3b9a0872860ab594ef6171d16a8b61c305b20480ee-256.webp",Alabbassia TV
@@ -345,10 +347,6 @@ https://183.giatvcdn.com/giatv/giatv-amusictv/amusictv/chunks.m3u8
 https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8
 #EXTINF:-1 tvg-id="AlphaTV.gr@SD" tvg-name="Alpha TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45167b9160e412f4f09e1277500c905e4e1e727a42a40eacec3e820d46feb203-256.webp",Alpha TV
 https://alphatvlive2-ak.siliconweb.com/alphatvlive/live_abr/alphatvlive/live_source/chunks.m3u8
-#EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-name="AlternaTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4420a35c18e5e8b3aef095ba4312e95faf44ceedf8f3defdd815937077d78761.png",AlternaTV
-https://tv.alterna.ar/web/live.m3u8
-#EXTINF:-1 tvg-id="AnandTV.uk@SD" tvg-name="Anand TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/51105ebf6897a4c7a8e10f3107e4c11170a5b5e51761434a71e7fef984560ef7-256.webp",Anand TV
-https://live-anandtv.anandmedia.net/anandtvapp/anandtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in@India" tvg-name="Angel TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fc7bbdd6ab5a85b960f913c8b723a4bfb656fbbbddcbe8566350693131ff5642-256.webp",Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/chunklist_b3000000.m3u8
 #EXTINF:-1 tvg-id="AngelusTV.ro@SD" tvg-name="Angelus TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/83f3f6aa982b43d83a6abf148922ad1f1bf856d49d7d5e3fce8aff2de079c450-256.webp",Angelus TV
@@ -371,6 +369,8 @@ https://master.tucableip.com/ascontenido/tracks-v1a1/mono.ts.m3u8
 https://live-news.asharq.com/asharq_1080p.m3u8
 #EXTINF:-1 tvg-id="AstraTV.gr@SD" tvg-name="Astra TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4955ec113806f527c2941315453a6cb2003d2fe2999397c5a429b051982fc576.png",Astra TV
 https://server.gointernet.gr/live/livestream.m3u8
+#EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-name="Atacama Noticias" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9b26879abe0289bfe9babea1c668023d55e1b4d03da5abc894054244d3e8689c-256.webp",Atacama Noticias
+https://v2.tustreaming.cl/atacamanoticias/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="ATVColombia.co@SD" tvg-name="ATV Colombia" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/086f271829669ce8ee893e2fe92b265eaaf018346d2825f643ba778ad30b755c-256.webp",ATV Colombia
 https://movil.ejeserver.com/live/atvcol.m3u8
 #EXTINF:-1 tvg-id="AutenticaTelevision.pe@SD" tvg-name="Autentica Television" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/52b3fdfed4ce2864fd4dbf8c1b0564b324a36c939307fd15547db59de15eea5b.png",Autentica Television
@@ -386,15 +386,15 @@ https://tv.beatfm.nl/live.m3u8
 #EXTINF:-1 tvg-id="BenieTV.ci@SD" tvg-name="Benie TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6ae23c1e9feeae7b486bf00d6a958e524449a340fb65b8a5e4a5eeffc4585c0b-256.webp",Benie TV
 https://tv.voozmedia.fun/benietv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="BethelTV.pe@SD" tvg-name="Bethel TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bd5aa5a6dd9b390beeaf9f1cd202462f5e3930a6d825467ceb2e180c964b3c18.jpg",Bethel TV
-https://alfa.betheltv.tv/srt/3_abr/srt/3_source/chunks.m3u8?nimblesessionid=225284003
+https://alfa.betheltv.tv/srt/3_abr/srt/3_source/chunks.m3u8?nimblesessionid=225754567
 #EXTINF:-1 tvg-id="BhagyamTV.in@SD" tvg-name="Bhagyam TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/132ad17dbe4f768425dcf39a0079393bf5e7ca1b0efac9135806cbcb274557ad-256.webp",Bhagyam TV
 https://ott.bhagyam.net/hls/bhagyamweb/tracks-v1a1/index-1409148900-now.m3u8
 #EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-name="BOKTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0f81c8680fda89399183db299f45a4da4b0dbdf4a21b7ffc79883c42001c5144-256.webp",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c_hd720.m3u8
 #EXTINF:-1 tvg-id="BonaoTV.do@SD" tvg-name="Bonao TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fce08de12ad64618e76c5aac328392af5c0279296eeda611a3f348f35f053589-256.webp",Bonao TV
-https://tele-stream.telecasa.net/live/st2/bonaotv-hd/72975445.m3u8
+https://tele-stream.telecasa.net/live/st2/bonaotv-hd/37943856.m3u8
 #EXTINF:-1 tvg-id="BusuiocTV.md@SD" tvg-name="Busuioc TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ade64844ec896cc429ea8d7b6e6d3649cddff9e0703a15a481cdd255d50b8cb9-256.webp",Busuioc TV
-https://live.busuioctv.md/hls/busuioctv/4_6/index.m3u8?tkn=2699790300
+https://live.busuioctv.md/hls/busuioctv/4_6/index.m3u8?tkn=3116857743
 #EXTINF:-1 tvg-id="CanThoTV.vn@SD" tvg-name="Can Tho TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/40fdc45f03ea9c4d7d29dd5cc03d75284c486ecdd8497274bc0891d49cd3b23c-256.webp",Can Tho TV
 https://live.canthotv.vn/live/tv/chunklist.m3u8
 #EXTINF:-1 tvg-id="CanaTVDigital.do@SD" tvg-name="Cana TV Digital" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1d8566d77309d0f416b8a0cf1a7018ad628746a1bc8f5a35bf606a3b3b630aa6.png",Cana TV Digital
@@ -402,7 +402,7 @@ https://cdnfox.hostlagarto.com/canatvdigital/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Canal21Tachira.ve@SD" tvg-name="Canal 21 Tachira" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0babb6ab9a253bf4d3cd6a6f27c962f6e0beb6724f7f647922b2d81d3933b779-256.webp",Canal 21 Tachira
 https://stmv2.voxtvhd.com.br/canal21/canal21/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4RD.do@SD" tvg-name="Canal 4 RD" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1528606a73dd3c15a5d5359317e703e5bfd6d41e7c88a69bbed24b23f5098f6e-256.webp",Canal 4 RD
-https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/chunklist_b21325193.m3u8
+https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/chunklist_b22685581.m3u8
 #EXTINF:-1 tvg-id="Canal55TelemoriscoTV.co@SD" tvg-name="Canal 55 Telemorisco TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8857ab07ad9f1c6d049f030cb3b1e2792837bb93cf784ba23b33ed507796d31c-256.webp",Canal 55 Telemorisco TV
 https://canal.mediaserver.com.co/live/telemorisco.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-name="Canal Cine Dios" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a931ecad87f259b978c65bb22cf8d0d1c6f37866542355d97ed140eddc9d5a6e-256.webp",Canal Cine Dios
@@ -424,17 +424,15 @@ https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 #EXTINF:-1 tvg-id="CelebTVUK.uk@HD" tvg-name="Celeb TV UK" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ace251d199a72a4b5ae5290b192b8df9f114a2d30b550e3014b9f57d2e3eeffb-256.webp",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="ChannelDivya.in@SD" tvg-name="Channel Divya" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1661720cde00162f678c5be1bd621d8e5209c2c4aab153d9ab1ec21d47faa478-256.webp",Channel Divya
-https://mcncdndigital.com/Divya/livestream/main_stream.m3u8?s=a0166bf8d8a01970111b84c0
+https://mcncdndigital.com/Divya/livestream/main_stream.m3u8?s=af8f26df6e96c9528af5c079
 #EXTINF:-1 tvg-id="ChannelWIN.in@SD" tvg-name="Channel WIN" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/24fd584a650994b6de10a36b5550e701b927306a89c1647857174ff2e3ea4934-256.webp",Channel WIN
 https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
 #EXTINF:-1 tvg-id="Cine1.tr@SD" tvg-name="Cine 1" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7d7a3aae7c09941be94721afee39d7c638d8eda8e2145fe67964d98618a73d1a-256.webp",Cine 1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 tvg-id="CiracuTV.ec@SD" tvg-name="Ciracu TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4a42c713497fb5e1f232b66693a087c19e6cc7e1a9dfd2facb4e0ce737327776-256.webp",Ciracu TV
 https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
-#EXTINF:-1 tvg-id="CityTV.bg@SD" tvg-name="City TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/36d83b1d8ea3efbd2584abaab728c4d93ab8207db041938be9b462e41c62d236-256.webp",City TV
-https://tv.city.bg/play/tshls/citytv/1.m3u8
 #EXTINF:-1 tvg-id="CMBTelevision.co@SD" tvg-name="CMB Television" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b7a2e66eb1c8d7caaf6207acc9cfe800789e315b05d6f459ae9acc0da73c63b9.png",CMB Television
-https://cdn1.cmbcolombia.tv/bethesda/chunks.m3u8?nimblesessionid=1523185
+https://cdn1.cmbcolombia.tv/bethesda/chunks.m3u8?nimblesessionid=1539949
 #EXTINF:-1 tvg-id="CNBCArabiya.ae@SD" tvg-name="CNBC Arabiya" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/467a5d748518d633438c83ab1e68470087d4f85dd089e22355bd8bb8e6181374.svg",CNBC Arabiya
 https://cnbc-live.akamaized.net/cnbc/cnbcSource/cnbc_1080p/chunks.m3u8
 #EXTINF:-1 tvg-id="ColumnaTV.ro@SD" tvg-name="Columna TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8d4d4b11a6f3024c59bf9347dbcace9078e18f0b7bcdb968b188a01a6e040747-256.webp",Columna TV
@@ -524,23 +522,21 @@ https://tv.elyssatv.com/live/1080.m3u8
 #EXTINF:-1 tvg-id="EMITV.ro@SD" tvg-name="EMI TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ca2fa5c44b7ab375166caf2cff580228e862fc217a34594cfee0c56c7ba8f6d8-256.webp",EMI TV
 https://astra.emitv.ro/hls/emi/index.m3u8
 #EXTINF:-1 tvg-id="EnergiaTV.bq@SD" tvg-name="Energia TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5257af00f2554e47a986aef577ab1a79cc0480cb101471bdb0cce0ba11a06a4b-256.webp",Energia TV
-https://mia02.edge.sincerecloud.stream/live_v1/hlsts/x0WIhCuE18PzWGBpAgHXgQ/1798218786/CWDCTV_720/index.m3u8?output=actMdyoE
+https://mia02.edge.sincerecloud.stream/live_v1/hlsts/eBYKti0OGYN1lKQuwiW-wA/1798303353/CWDCTV_720/index.m3u8?output=actMdyoE
 #EXTINF:-1 tvg-id="ETV.ee@SD" tvg-name="ETV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/690f519f8ac08abe6b3457bb0c2d68fbe90995d75c5fe807ef7daa6c98dbfc1c-256.webp",ETV
-https://barf.err.ee/live/etv-kval2/index.m3u8?id=79844236474533
+https://yogurt.err.ee/live/etv-kval2/index.m3u8?id=27219394221121
 #EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-name="ETV 2" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/30b7e663e8260e67f6d428bbe483dcbf0d0d4768d9ff900b352070c78778ba3c-256.webp",ETV 2
-https://barf.err.ee/live/etv2-kval2/index.m3u8?id=28649415304484
+https://skroob.err.ee/live/etv2-kval2/index.m3u8?id=75355573228107
 #EXTINF:-1 tvg-id="FaithWorldTV.uk@SD" tvg-name="Faith World TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/19a20ebfa51471197c555921a2142b3f372ba35c3d076d68c5f7c2cc194f4259-256.webp",Faith World TV
 https://faithworldtv.abs.tv/1826926230/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="FGTV.kr@SD" tvg-name="FGTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b12c41689f765979d86d263d36ef3cd9f7f8b9b50cd1ca4e7c6cb8440613d6f7.png",FGTV
 https://fgtvlive.fgtv.com/smil:fgtv.smil/chunklist_b1128000.m3u8
 #EXTINF:-1 tvg-id="FieriTv.al@HD" tvg-name="Fieri Tv" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/29603cfe9a7f809660d12432877a945e69be517fd2ae7f388f231a2998192885.png",Fieri Tv
-https://live.fieritv.com/hls/fieritv/4_5/index.m3u8?tkn=2876267075
+https://live.fieritv.com/hls/fieritv/4_5/index.m3u8?tkn=2020268477
 #EXTINF:-1 tvg-id="FilinfoTV.bf@SD" tvg-name="Filinfo TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/25969d81dd6c07bf2d1223f540784fbe78ee5c592735a52046c32a9fe8c3beb2-256.webp",Filinfo TV
 https://d3t1ss6x7vm1uz.cloudfront.net/hls/720p/index.m3u8
 #EXTINF:-1 tvg-id="FirstIndiaNews.in@SD" tvg-name="First India News" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1f12132b93690029b30f870d73b5d856bdc9981b3d2fb97b3f79d4fcfb09bc2b-256.webp",First India News
 https://xlbor37ydvaj-hls-live.wmncdn.net/firstindianewstv1/live.stream/chunks.m3u8
-#EXTINF:-1 tvg-id="FortalezaTV.cl@SD" tvg-name="Fortaleza TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fdb3649080e325ec3f599aff1222ebbd376ecbe23c192a1d85052c4820e84f2c.png",Fortaleza TV
-https://multimedia.fortalezatv.cl/video/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="FortisTV.ng@SD" tvg-name="Fortis TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2ea3cd01fd94d338ad3ec77cfd3ddd70f556f28e29a6052b443abb5d50a48d9e-256.webp",Fortis TV
 https://stream.fortistv.com/hls/fortis-news/index.m3u8
 #EXTINF:-1 tvg-id="FrecuenciaFTV.co@SD" tvg-name="Frecuencia F TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/47cd732b361b3a405a6afeb00e86b9807e5114133adf9e4037d6af3e28b44d72-256.webp",Frecuencia F TV
@@ -567,16 +563,14 @@ https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d51
 https://stream1.28tv.online/HilandoFinoTvcanal77/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="HindiKhabar.in@SD" tvg-name="Hindi Khabar" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d69ae8b66eccd083b30c78b50b7d06490896c5ff3f0eac2ee081ce7981f894ea.png",Hindi Khabar
 https://stream.ottlive.co.in/hindikhabar/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="HLANDTV.kr@SD" tvg-name="HLAN-DTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ffa8ecd7be9a9e43997ac01a879be3abbf13846ab4c6cb1cb2a1b8e235c8319f-256.webp",HLAN-DTV
-https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCGDTV.kr@SD" tvg-name="HLCG-DTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a6f06a111c61e3ca6c3d456da4a9b5e4e02cd46da916f8711f1ac2a74ac193ae-256.webp",HLCG-DTV
 https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCQDTV.kr@SD" tvg-name="HLCQ-DTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3e0692fc6ccc3ccc83021001fc1ddf5a298955a37f3ce8f42d3779a8865dcc6a-256.webp",HLCQ-DTV
 https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HLDPDTV.kr@SD" tvg-name="HLDP-DTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c3179707e7457457f40e9f6ceb21e5fd1b042a78386a061702ef390e77556c50-256.webp",HLDP-DTV
-https://stream.ubc.co.kr/hls/ubctvstream/1_2/index.m3u8?tkn=1185066579
+https://stream.ubc.co.kr/hls/ubctvstream/1_2/index.m3u8?tkn=3631589
 #EXTINF:-1 tvg-id="HLKJDTV.kr@SD" tvg-name="HLKJ-DTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/434dc25b0c15efe3c84ba95060f3e49e2d398431fe1f6e0a3e26b036f70992f2-256.webp",HLKJ-DTV
-https://media.jibs.co.kr/stream/1_2000_152352/index.m3u8
+https://media.jibs.co.kr/stream/1_2000_152379/index.m3u8
 #EXTINF:-1 tvg-id="HosannaVision.pa@SD" tvg-name="Hosanna Vision" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e66902ebe786364afbb355d2ef93e27bfb55a477d40e57031db0670622ce0f6c-256.webp",Hosanna Vision
 https://1206618505.rsc.cdn77.org/LS-ATL-59020-1/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-name="Hunan TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b1ca65294a8d7ca5b2ff2d69dfca70fc942f2fe0dfbbfd2506f9d8ddc23a4cbb.png",Hunan TV
@@ -608,7 +602,7 @@ https://online.tvimpact.live/hls/impact_tv.m3u8
 #EXTINF:-1 tvg-id="InPuiiMei.ro@SD" tvg-name="In Puii Mei" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ed4587232fd29381655f7aca181220e8a4b005d77ff4e0cea58f99ee28931df9-256.webp",In Puii Mei
 https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
 #EXTINF:-1 tvg-id="IonianTV.gr@SD" tvg-name="Ionian TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c07f9753b3cec7b9c31c175da9b53644761db9c3224b7863f0bcd20e9ed7a204-256.webp",Ionian TV
-https://stream.ioniantv.gr/ionian/live_abr/ionian/live_1080p/chunks.m3u8?nimblesessionid=17229075
+https://stream.ioniantv.gr/ionian/live_abr/ionian/live_1080p/chunks.m3u8?nimblesessionid=17407179
 #EXTINF:-1 tvg-id="IraneFardaTV.uk@SD" tvg-name="IraneFarda TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fbb86b366406778f30b0f5a56130ad652274e83a41b574e234355cee46d209fd-256.webp",IraneFarda TV
 https://iranefardalive.com/stream/live.m3u8
 #EXTINF:-1 tvg-id="iRoast.ro@SD" tvg-name="iRoast" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4ac45fd597ffda1cdb9a7edc6e094842afbd32dd9172117de3faa41fbc6750ae-256.webp",iRoast
@@ -620,11 +614,7 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
 #EXTINF:-1 tvg-id="JC1.cz@SD" tvg-name="JC1" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/105b6df72999d77a5e7ecbf49c106ea47c37cf57b06388161b37666935f0aeb9-256.webp",JC1
 https://stream.jc1.cz/hls/jc1.m3u8
 #EXTINF:-1 tvg-id="JeremiahTV.pk@SD" tvg-name="Jeremiah TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5a988c6a1230b759a3f39d39f1e33b8effadcb59751f0f257e29a61d88d374bf-256.webp",Jeremiah TV
-https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8?tkn=1892432551
-#EXTINF:-1 tvg-id="JFVTV.sv@SD" tvg-name="JFV TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bc13acaeff2b79fc9984feed9e4321b60127fb5dee97db48839f8b15670e0130.jpg",JFV TV
-https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/chunks.m3u8
-#EXTINF:-1 tvg-id="JogjaTV.id@SD" tvg-name="Jogja TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/29813e5413038ba5884c6f623d4bdbb4d15a71f755307808a7f4da0687786bb1-256.webp",Jogja TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
+https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8?tkn=3920703852
 #EXTINF:-1 tvg-id="K100.is@SD" tvg-name="K100" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2d5fd5dc7e619cd9a73a139a155a1fc9fb8277486a36075bb2635dd6aa6aafd9-256.webp",K100
 https://k100streymi.mbl.is/beint/k100/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="KaluTV.co@SD" tvg-name="Kalu TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/851fa3c9e10d0b647f6701990e310ef6ed32932e89b2292e8f60f921a3da7201-256.webp",Kalu TV
@@ -636,7 +626,7 @@ https://tv.kanal8.mk/live/kanal8.m3u8
 #EXTINF:-1 tvg-id="KanshiTV.uk@SD" tvg-name="Kanshi TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c7d521137682dfe33fddefa2006ffb3f8427f7f7e6bd6a2c16be1e078f143a76-256.webp",Kanshi TV
 https://live.kanshitv.co.uk/mobile/kanshitvkey_720p.m3u8
 #EXTINF:-1 tvg-id="KayiTV.tr@SD" tvg-name="Kayi TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/72e8218d8658883770f19c487fe11936ffdfc2207f3425b58eb6b92b477c9a49-256.webp",Kayi TV
-https://mediaserver1.castpin.com/hls/kayitv/1_0/index.m3u8?tkn=3525555120
+https://mediaserver1.castpin.com/hls/kayitv/1_0/index.m3u8?tkn=1441612779
 #EXTINF:-1 tvg-id="KritiTV.gr@SD" tvg-name="Kriti TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e589fe7df3009b57dc4cbbc584c5a2b74956d3fe67126f282954a44d82bb01fb.png",Kriti TV
 https://cretetvlive.siliconweb.com/cretetv/liveabr/cretetv/live_source/chunks.m3u8
 #EXTINF:-1 tvg-id="KTV.ug@SD" tvg-name="KTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a2f9c30510c8aee68cfa85a8b250a0ccb4df4aebf8c15a3307e48bc6a5d3f97e-256.webp",KTV
@@ -652,9 +642,11 @@ https://lencatelevision.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" tvg-name="LibelulaChile TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4c4a07882959c15cfc4e08b28326c4b256ef6ca472b7d9b31b3f1de6bd89d8da-256.webp",LibelulaChile TV
 https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1 tvg-id="LivingAsiaChannel.ph@HD" tvg-name="Living Asia Channel" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/779df448a026700fdfda8468b7456a1df0cd85fc539a06f8a7623618c20f1bc0-256.webp",Living Asia Channel
-https://cdn.vegasplus.us/vegas/lac/chunks.m3u8?nimblesessionid=6905266
+https://cdn.vegasplus.us/vegas/lac/chunks.m3u8?nimblesessionid=6951398
 #EXTINF:-1 tvg-id="LivingIndiaNews.in@SD" tvg-name="Living India News" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/56deacbed6a1d20a7a823b294aa0c608785a4037dba3ae6fe318eaca9c1e494d-256.webp",Living India News
 https://livingindia.ottlive.co.in/livingindia/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="LougaTV.sn@SD" tvg-name="Louga TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e5baf753569c683031bd9bff9ac35bc1388bdf8c6f2779e48e9a9fd4833d1a15.jpg",Louga TV
+https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveWorldUK.ng@SD" tvg-name="LoveWorld UK" group-title="International" tvg-logo="https://i.imgur.com/JgHbDmF.png",LoveWorld UK
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/chunklist_b546000_sleng.m3u8
 #EXTINF:-1 tvg-id="LoveworldSAT.ng@SD" tvg-name="LoveworldSAT" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/74ad8d375b9921b390a334cfb30bcbeb625265c38a8fa0674c51b1777fb42bf3-256.webp",LoveworldSAT
@@ -680,13 +672,13 @@ https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8
 #EXTINF:-1 tvg-id="MasRadioTV.cl@SD" tvg-name="Mas Radio TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb12b968046753a3c22b9d08000b1b0471670f2a0664fc32b863903c07a25560-256.webp",Mas Radio TV
 https://iptv.intersurtv.cl/intersur_mauletv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Matele.be@SD" tvg-name="Matele" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8c80de66ace6dedb225123e8b17629d963e5c62db0bab4492b33f5ee498eee8d.png",Matele
-https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/78b1b63299d3c5f278ebb908.m3u8
+https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/afcef972958051fd914dc08d.m3u8
 #EXTINF:-1 tvg-id="MaxTV.ch@SD" tvg-name="Max TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/936988c23cee882b34212173ca302b68f8b6fb0b25a8e027ab40bd8c86feafd9.png",Max TV
 https://cdn.katapy.io/cache/stream/katapytv/dieu/720.m3u8
 #EXTINF:-1 tvg-id="MediCOOLTV.ro@SD" tvg-name="MediCOOL TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/04ad80fb2713586727617348b249ede502d158b54532b2f9d5ece5924e8e6938-256.webp",MediCOOL TV
 https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8
 #EXTINF:-1 tvg-id="MegaNews.gr@HD" tvg-name="Mega News" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/76344705b3d94873d28267d9e46bfa1eb88c9b6f7ad3878341f75ded052c362a-256.webp",Mega News
-https://streamcdne2-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/chunklist_b3200000.m3u8
+https://streamcdne3-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/chunklist_b3200000.m3u8
 #EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-name="MegaVision TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/814964f0fbfa1330cbb4b8f027935325cd16c5d9727824379c274c95c7a4bc75-256.webp",MegaVision TV
 https://server2grupocam.com/megavision/MV/playlist.m3u8
 #EXTINF:-1 tvg-id="MeieTVMali.ml@SD" tvg-name="Meie TV Mali" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e0f480fee1519c32ba53b70d11904fe55bbbe6608699f62b3e3055f802b5c64b-256.webp",Meie TV Mali
@@ -726,7 +718,7 @@ https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 #EXTINF:-1 tvg-id="NavarreteTelevision.do@HD" tvg-name="Navarrete Television" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/996d0548728a76e8a8beeb58283ff4a022b6e977d59077846740ebc718571bb7-256.webp",Navarrete Television
 https://cnn.hostlagarto.com/ntvnavarrete/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="News24.al@SD" tvg-name="News 24" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c2dee03815e8face77fd3c4630fe02692639bcfc1d5ac68afa2cbc2857aa44d7-256.webp",News 24
-https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1731157241
+https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1733918317
 #EXTINF:-1 tvg-id="NewsMarathi24x7.in@SD" tvg-name="News Marathi 24x7" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d018eaab7c1027d8763bf0298127e08c1946c12419b9fda464bb84acbe83a3fe-256.webp",News Marathi 24x7
 https://live1.ottlive.co.in/newsmarathi/newsmarathi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="News1.th@SD" tvg-name="News1" group-title="International",News1
@@ -749,18 +741,14 @@ https://v2.tustreaming.cl/odiseatv/tracks-v1a1/mono.ts.m3u8
 https://oirtv.oireachtas.ie/hls_1.m3u8
 #EXTINF:-1 tvg-id="Okto.at@SD" tvg-name="Okto" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/00400666875454111744c3370ee18b3f9d8cd2c005c8d6c29160c47c3f72fe5b-256.webp",Okto
 https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/hfqt7lvm/1080/chunklist.m3u8
-#EXTINF:-1 tvg-id="OliTV.in@SD" tvg-name="Oli TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f5566ca9187c8b1e45bb4938a3fd019aef138ba4494be79769093cc43f1d8806-256.webp",Oli TV
-https://live.olidigital.in/olitv/olitv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="On4TV.tr@SD" tvg-name="On4 TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/146ba6e00906c9f419cf8d75d750383a1c8bba8b2e525023dcd94e28621adf63.png",On4 TV
-https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8?nimblesessionid=5018720052
+https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8?nimblesessionid=5030371662
 #EXTINF:-1 tvg-id="ONDADIGITAL.pe@SD" tvg-name="ONDA DIGITAL" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ac4cb3b55c6ec21ea062e7039525abf7a97d9a88fd60b0c705be34d365286a20.jpg",ONDA DIGITAL
 https://tv.ondadigital.pe/ondadigital/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="OnzaTV.ve@SD" tvg-name="Onza TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3126cc66f4721c7416a3606fa098f977f32ca830210f151ad7f00b87aeddeeaa-256.webp",Onza TV
 https://streaming.hostpannel.lat/hls/video_156/index.m3u8
-#EXTINF:-1 tvg-id="ORBITTV.do@SD" tvg-name="ORBIT TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6132d80068f0e94d90becd5bc36ec69097f6cff320dcc79b5b96a199a7e91c5b-256.webp",ORBIT TV
-https://edge.essastream.com/orbittv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="OUN.kr@SD" tvg-name="OUN" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e23aefbc7045cfe00a60f67ebba95206a22c1f76dc638e3de517cb48b01c6022-256.webp",OUN
-https://live.knou.ac.kr/knou1/live1/chunklist.m3u8?solsessionid=7c082df5947cfeefb33c93ffa47a79de
+https://live.knou.ac.kr/knou1/live1/chunklist.m3u8?solsessionid=35711d7c9076cc07e925855d55ddd911
 #EXTINF:-1 tvg-id="PalestineAlYawm.lb@SD" tvg-name="Palestine Al Yawm" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb5acd77815f72cd11f051c6a42d79893026a37ccbef3f515a5b596e1dc2409e.png",Palestine Al Yawm
 https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
 #EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-name="Paraguay TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2725fb34e85799327ca1f70bda77d0aefcfdccee87c4e5ddced33571586f7dba.png",Paraguay TV
@@ -770,19 +758,19 @@ https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
 #EXTINF:-1 tvg-id="PointeTV.ag@SD" tvg-name="Pointe TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a54707486ca527aa7ea3e494612ceb753d68a1442adebd2209cd89aaea371c9a-256.webp",Pointe TV
 https://tv.pointville.ag/hls/mystream.m3u8
 #EXTINF:-1 tvg-id="PowerDance.tr@SD" tvg-name="Power Dance" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/89bfea7c2bba3335263e01e54febe66cd4b09508c63720f4a4ed4e117a6ad2d7-256.webp",Power Dance
-https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1368776123
+https://livetv.powerapp.com.tr/dance/dance.smil/chunks.m3u8?nimblesessionid=1373230093
 #EXTINF:-1 tvg-id="PowerLove.tr@SD" tvg-name="Power Love" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ed46ee4eb617e060688313e509d18efe35b59f7d954cfec04f1a550d80948690-256.webp",Power Love
-https://livetv.powerapp.com.tr/plove/love.smil/chunks.m3u8?nimblesessionid=1368776125
+https://livetv.powerapp.com.tr/plove/love.smil/chunks.m3u8?nimblesessionid=1373230101
 #EXTINF:-1 tvg-id="PowerTV.tr@SD" tvg-name="Power TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1ef818c96764522365718ae37679310f894efe68184b4a9701c05ed1b7037d88.png",Power TV
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1368776124
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1373230095
 #EXTINF:-1 tvg-id="PowerTurkAkustik.tr@SD" tvg-name="PowerTurk Akustik" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/121fdcc59fe6a1e4dbddd16a3d495a4e9b391b14b2327ccfc8f406f85ecbfa45-256.webp",PowerTurk Akustik
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/chunks.m3u8?nimblesessionid=1368776169
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/chunks.m3u8?nimblesessionid=1373230094
 #EXTINF:-1 tvg-id="PowerTurkSlow.tr@SD" tvg-name="PowerTurk Slow" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6b191586ae334ee509f455ddc5ffb5cccc25132e4a49e03329d802d1e9b670df-256.webp",PowerTurk Slow
-https://livetv.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8?nimblesessionid=1368776170
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8?nimblesessionid=1373230103
 #EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" tvg-name="PowerTurk Taptaze" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/12ab023170e267e98280840e86449045782dca1caf41fc9005d2cea050c3db83-256.webp",PowerTurk Taptaze
-https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/chunks.m3u8?nimblesessionid=1368776172
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/chunks.m3u8?nimblesessionid=1373230099
 #EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-name="PowerTurk TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7651888d90ce6b9a1c984688bd4320e6c31abde5015055f7f7281f01d9682eb5-256.webp",PowerTurk TV
-https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1368776168
+https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist_b7596000_sltur.m3u8?nimblesessionid=1373230096
 #EXTINF:-1 tvg-id="PPPTV.ke@SD" tvg-name="PPP TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c2ef2a42d0eb189555fd7d8e0407c5c30810768dda6380bbfcb73eabef758c5.png",PPP TV
 https://video.pppfan.com/hls/720p/index.m3u8
 #EXTINF:-1 tvg-id="PragNews.in@SD" tvg-name="Prag News" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f35e9a69b8e90998913d9c515c72c8296d8fc1d3dc2d106185795a0c61ad324f-256.webp",Prag News
@@ -805,6 +793,8 @@ https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8
 https://live-streaming.dpgmedia.net/qmusic-nl-srt-y1xf5lha3ebd4eaq0tcup2rm6umy7/index_720.m3u8
 #EXTINF:-1 tvg-id="QPVN.vn@HD" tvg-name="QPVN" group-title="International",QPVN
 https://qpvn.vn/live/qpvn/1080p.m3u8
+#EXTINF:-1 tvg-id="QubTV.ro@SD" tvg-name="Qub TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/633f93a0c55db41864118db764668244aa047e719de6d1804466d25fd2894678-256.webp",Qub TV
+https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
 #EXTINF:-1 tvg-id="Radio350.nl@SD" tvg-name="Radio 350" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5d4aa5976fd543252a42ceb9e66108285c1ac2958aa9092189644f9c89a00bb3-256.webp",Radio 350
 https://stream.radio350.nl/hls/radio350.m3u8
 #EXTINF:-1 tvg-id="RadioIdeal.hn@SD" tvg-name="Radio Ideal" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ea0ae7a1e43b037648dc33475a855275d3d6a1bb87b6c28662794fd542058c21-256.webp",Radio Ideal
@@ -823,6 +813,8 @@ https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
 https://stream.realitatea.net/realitatea/plus_md/medialist_7351611093486677382_hls.m3u8
 #EXTINF:-1 tvg-id="RedeImpactoGospelTV.br@HD" tvg-name="Rede Impacto Gospel TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/88bd837c572be291148b1acbb800fbe9b11d11452a624d9971a279f4fe0d1f9b-256.webp",Rede Impacto Gospel TV
 https://radiosnet.site/hls/redeimpactogospeltv/720p.m3u8
+#EXTINF:-1 tvg-id="ReformaTV.ve@SD" tvg-name="Reforma TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d90ff6391869e26099281b2cf7f4b6556f350136fbcec6aa00260f357184e9ce.png",Reforma TV
+https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="RiddimHopeTV.tt@SD" tvg-name="Riddim & Hope TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/446f1f214e89b96697b186c26d1d883770db7fdea87b3cd666b7baa91c4a22b7-256.webp",Riddim & Hope TV
 https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/chunks.m3u8
 #EXTINF:-1 tvg-id="RioniTV2.ge@SD" tvg-name="Rioni TV 2" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/08fa46e21040015667d48e8116e44b11fced8a4f5b7a37448788d6d52b90d6a8.png",Rioni TV 2
@@ -832,7 +824,7 @@ https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
 #EXTINF:-1 tvg-id="RSelvaTV.pe@SD" tvg-name="RSelvaTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0073a449061ba792bc7478ef28ae6ea30ef375b3362cd4f1b169799935f2a57c-256.webp",RSelvaTV
 https://live.obslivestream.com/selvatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RTA.af@SD" tvg-name="RTA" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/04ff7ac3fb1282395ac62749699070e0aa050f373fd1b9492c652603f16244c8-256.webp",RTA
-https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/f30be70f3981cc4f6a455167.m3u8
+https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/036fe332fd9edf0b53921c89.m3u8
 #EXTINF:-1 tvg-id="RTLGold.lu@SD" tvg-name="RTL Gold" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/55bfc30b6b0d7b21cfa3fc7293f3c94b80f6748039c6d1621ccf3594f5a76a47-256.webp",RTL Gold
 https://stream.rtl.lu/data/live/tele/rtlgold/1080p.m3u8
 #EXTINF:-1 tvg-id="RTLTeleLetzebuerg.lu@SD" tvg-name="RTL Tele Letzebuerg" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eae7bb965f970e3c87d4334bf28677444953334ae8576a1158da43534021bd41-256.webp",RTL Tele Letzebuerg
@@ -849,6 +841,8 @@ https://tv3ecuador.site/hls/stream/index.m3u8
 https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/chunklist_b5628000.m3u8
 #EXTINF:-1 tvg-id="RudawTV.iq@SD" tvg-name="Rudaw TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f83d422a1b22231bf7f64f8dbd59159082dfc2e61fee91f4726a835447676b4e-256.webp",Rudaw TV
 https://live.rudaw.net/hls/rudaw-tv/stream_1080p.m3u8
+#EXTINF:-1 tvg-id="SachBedhadak.in@SD" tvg-name="Sach Bedhadak" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/08aac9665453c8563516d2f4065fd012d6f6874e45d33ab7d7e09df5340d6ecb-256.webp",Sach Bedhadak
+https://sbnews.nexcdn.online/sbnews/live/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="SafeerTV.uk@SD" tvg-name="Safeer TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/31d737748b85983cba96b67351df95c5fb452aeab6536d05a66e80ce3b384bf9-256.webp",Safeer TV
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/xslgfqbb/1080/chunklist.m3u8
 #EXTINF:-1 tvg-id="SaliraTV.id@SD" tvg-name="Salira TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0c28fec1fb3da312482361f2d5263400878eb877ee93212cf05b10ce1885853a-256.webp",Salira TV
@@ -872,11 +866,9 @@ https://stream1.28tv.online/Simavision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae@HD" tvg-name="Sky News Arabia" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6ced949836ee06c55dc3adafb3c060c23fd3b6ff6d601bfc8d1373af5820b560-256.webp",Sky News Arabia
 https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/b7fda070bc65954039e47bb1.m3u8
 #EXTINF:-1 tvg-id="SmartTV.ro@SD" tvg-name="Smart TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4350a7d406c9a78f6bc2cf160199846e3e2682d3de268ebe2b59d4a8dc8d95db-256.webp",Smart TV
-https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
+https://stream-aleph.m.ro/live/Smartv.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="SolTV.gq@SD" tvg-name="SolTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9d0b531b66ffb6b7227c2afade3bdeb009db07fe745c845767ca468c9ccceb74-256.webp",SolTV
 https://stream.solmediaeg.com/soltv/soltv.m3u8
-#EXTINF:-1 tvg-id="SPCCanal15.bo@SD" tvg-name="SPC Canal 15" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/23615d8bb61b94ac2b723ecf3b74f71779adee55ebfe6d56bc1c6164e2a958a7-256.webp",SPC Canal 15
-https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/chunks.m3u8
 #EXTINF:-1 tvg-id="STOUChannel.th@SD" tvg-name="STOU Channel" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bef54efca2f8428ae958869f07d3f43ed40da6f434e3e88b49489fd8de0b88f9.png",STOU Channel
 https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="StreekstadCentral.nl@SD" tvg-name="Streekstad Central" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a03164e111dcd82bf13232d3c335843e5dfd676d48aafcd866967ef1d6003af-256.webp",Streekstad Central
@@ -893,16 +885,12 @@ https://livetv.tarangplus.in/tarangmusic-origin/live/tarangmusic-origin/live_720
 https://livetv.tarangplus.in/tarangtv-origin/live/tarangtv-origin/live_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="TBSTV.kr@SD" tvg-name="TBS TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/0154168371550cd4fdb8aa36289828174b2560200a4611cfd95d06c411032c40-256.webp",TBS TV
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/chunklist_b4692000.m3u8
-#EXTINF:-1 tvg-id="TeleProyectoTV.do@HD" tvg-name="Tele Proyecto TV" group-title="International" tvg-logo="https://imgur.com/LmBxN5x.png",Tele Proyecto TV
-https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8
 #EXTINF:-1 tvg-id="Tele7ABCHD.ro@SD" tvg-name="Tele7ABC HD" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b7fba924adb09bcf9700cf2e631ae8d3b96a0e25fe86ff264b0ef8857a60ac0b-256.webp",Tele7ABC HD
 https://live.tele7abc.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="Tele7music.ro@SD" tvg-name="Tele7music" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f9eb0f1947b8f2f9bcfc680d1a42fa9a38631d2da515b953fc9cb0fdda89573e-256.webp",Tele7music
 https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="Telearuba.aw@SD" tvg-name="Telearuba" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/585af1bb80c1733232e85876c895e017a8e6c13ba190db40afc61f1bbc8867c8-256.webp",Telearuba
 https://cdn01.setar.aw/Telearuba/telearuba/playlist.m3u8
-#EXTINF:-1 tvg-id="Telebolivar.co@SD" tvg-name="Telebolivar" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2a7e5398296def7bc402b4848af501db6101067642165d041a480e401cc0049e.png",Telebolivar
-https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="TelecolorYurimaguas.pe@SD" tvg-name="Telecolor Yurimaguas" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f4a5ac90daa49b8664e0961109296a1d9d7e4f2f4546f0d399d144ec067fc07e-256.webp",Telecolor Yurimaguas
 https://live.obslivestream.com/telecolormux/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TelevisionEspoir47.tg@SD" tvg-name="Television Espoir 47" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1cb69fc24b942d4a1c47216e56ada9284caf6557246e2f67118dfbcd4f90e433-256.webp",Television Espoir 47
@@ -927,6 +915,8 @@ https://server.thelegitpro.in/tnpnews/tnpnews/tracks-v1a1/mono.m3u8
 https://stream.rtl.lu/data/live/tele/rtltodayradio/1080p.m3u8
 #EXTINF:-1 tvg-id="TopNews.th@SD" tvg-name="Top News" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1108f7ecf46af45e26f252adfa2ba20c44fbb95b9016f28fb44edce1d3d0c47f-256.webp",Top News
 https://live.topnews.co.th/hls/topnews_a_720.m3u8
+#EXTINF:-1 tvg-id="TrishulBroadcastingNetwork.sr@SD" tvg-name="Trishul Broadcasting Network" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2be0b56901eea1d970156af9cc75bca5eb5421fdbb5b56c5ea7d631772e79743.jpg",Trishul Broadcasting Network
+https://live.suricloud.com/hls/tbntv/4_5/index.m3u8?tkn=3466329666
 #EXTINF:-1 tvg-id="Trivu.pe@SD" tvg-name="Trivu" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/92fb61b0534b9c930e88f73460a54040059aae490febc7ae38513f53bd69c99a-256.webp",Trivu
 https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
 #EXTINF:-1 tvg-id="TRTArabi.tr@SD" tvg-name="TRT Arabi" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c40c066324897c41f7342552797cabef1706b4f20ae215339d46cb887bcc0e75-256.webp",TRT Arabi
@@ -934,11 +924,11 @@ https://tv-trtarabi.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-id="TuTV.ve@SD" tvg-name="Tu TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/eb5fa04026004ccd4986ba0e8425707d3e240bb51f9891dd50723e7df792b231.png",Tu TV
 https://astl-mainstr.qvixsolutions.com/asltvtu_ext/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="TuristikTV.mx@SD" tvg-name="Turistik TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c3e98a0c6827662489a8782d2c4404724bf3811e56aed92c8f31688d6d3b8cb5-256.webp",Turistik TV
-https://cdn1.cef-technology.com/stream_web/turistik/chunks.m3u8?nimblesessionid=80212586
+https://cdn1.cef-technology.com/stream_web/turistik/chunks.m3u8?nimblesessionid=80371454
 #EXTINF:-1 tvg-id="TVBrasil.br@SD" tvg-name="TV Brasil" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/814ea41ea6ea0d51c6b651740128acf1b399506828763f0282dbe7ae6c3fb68c-256.webp",TV Brasil
 https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/5b39467b436c123901e73397.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br@SD" tvg-name="TV Camara" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/cbe5f06a0e524051480fa49b45404822ab0aa521d5ebfcb583494bd98b367df5.png",TV Camara
-https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/80bd87bb36cbc1e8c4cff140.m3u8
+https://raw.githubusercontent.com/ivanocvitkovic/my-iptv/main/hls/56844953179e18f7fea185c7.m3u8
 #EXTINF:-1 tvg-id="TVCanalSur.do@SD" tvg-name="TV Canal Sur" group-title="International",TV Canal Sur
 https://streamtvs.tvcanalsur.com.do/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVGetsemani.sv@SD" tvg-name="TV Getsemani" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dfc94d11472d62505a5640f053236ab00ad7a6d978b982b353401f4c3f24963e-256.webp",TV Getsemani
@@ -948,7 +938,7 @@ https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPanorama.sk@SD" tvg-name="TV Panorama" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3bd5eb089810179510b112ca4552a9b5a3c615cb9d8d403be8f14cb82bd34266.png",TV Panorama
 https://public.live.rebit.tv/live/20750f0b-e12d-4915-a4c3-47c5db9ccbf6/avc,1080p,aac,128k.m3u8
 #EXTINF:-1 tvg-id="TVSenado.cl@SD" tvg-name="TV Senado" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b212defb982408abb115b637863fa56ca25d4d04bde7fa97d8e35d0c5dc72713.png",TV Senado
-https://janus-tv-ply.senado.cl/playlist/stream.m3u8?s=hd&t=&id=2c5f20ee-5be6-e57b-aeb5-f9845028969f&q=1&d=u
+https://janus-tv-ply.senado.cl/playlist/stream.m3u8?s=hd&t=&id=370f0648-5a7f-61ca-ffac-53d8bec7b803&q=1&d=u
 #EXTINF:-1 tvg-id="TVUniversalUruguay.uy@SD" tvg-name="TV Universal Uruguay" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d1afef5a1873e5bcd085e3c8e81abeee679ce5c4f5c2bf55432d83d298d9a9e1-256.webp",TV Universal Uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="TVGracia.co@SD" tvg-name="TVGracia" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/69dc0436940b026dce3831120e67ff1936110ff45a17f01e1bbf180a7512b41b.png",TVGracia
@@ -972,11 +962,11 @@ https://ulytau.tv/hls/stream_720p.m3u8
 #EXTINF:-1 tvg-id="UMSATVUInternacional.bo@HD" tvg-name="UMSA TVU Internacional" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/e90012e990cf4cab16a5d9765171822db7ab983d3783719b4e12479e3415e89f-256.webp",UMSA TVU Internacional
 https://edge.enhdtv.com/8026/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="UnifeTV.ar@SD" tvg-name="Unife TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/524020ad2d07f9e0a2a9809cc8948fe2c1469b1891151c30e4ef394a1ffe01d7-256.webp",Unife TV
-https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
 #EXTINF:-1 tvg-id="UniTV.ve@SD" tvg-name="UniTV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3c31a658b1a679c8c4cc4770a04b932d6e186584f5a97cb3ee9c21a165d26a05-256.webp",UniTV
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 #EXTINF:-1 tvg-id="UNUTV.md@SD" tvg-name="UNU TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c22c444df4eb51cb4285966448542660c5faec743b98e469a7f645e8396f145-256.webp",UNU TV
-https://live.unutv.md/hls/unutv/4_7/index.m3u8?tkn=893955753
+https://live.unutv.md/hls/unutv/4_7/index.m3u8?tkn=2182039766
 #EXTINF:-1 tvg-id="UTRK.kg@SD" tvg-name="UTRK" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/603483d252d5a51a36af9ecc5704bcea081e884cef03fd58ed8f24f70beda0bf-256.webp",UTRK
 https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
 #EXTINF:-1 tvg-id="Vallevision.do@SD" tvg-name="Vallevision" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/84a3c87a7309cae7a82f5b3665a3b66e350d8c433bd1946d55153cae1ac51178-256.webp",Vallevision
@@ -991,10 +981,6 @@ https://live.skystream.in/live/vbcthdpza/tracks-v1a1/mono.m3u8
 https://live.visir.is/hls-live/visir.smil/chunklist_b4736000.m3u8
 #EXTINF:-1 tvg-id="WairarapaTV.nz@SD" tvg-name="Wairarapa TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1f9d4158bc8e1ef4e9e18a8e880511403cfe1db381fd3c87e27bcf7af705e316-256.webp",Wairarapa TV
 https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
-#EXTINF:-1 tvg-id="Wapp.cl@SD" tvg-name="Wapp" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a17aaac8d8cb4cde2187ba9d5e373a4c24bf0cab55b3d4e00ac7e013919a274f.png",Wapp
-https://stream.wapptv.cl/video/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="XtraTv.do@HD" tvg-name="Xtra Tv" group-title="International" tvg-logo="https://xtratvrd.com/logo512.png",Xtra Tv
-https://edge.essastream.com/xtratv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ZarokTV.tr@SD" tvg-name="Zarok TV" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5b73bcdb8a688dc90d981f4b88e668ff3e0458cd193e046777069f9ac3faa6a0.png",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="ZBBhakti.in@HD" tvg-name="ZB Bhakti" group-title="International" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5a046ebe25d2b6c26f71a454942272adc717342cb3698b6306597922e01f774c-256.webp",ZB Bhakti
@@ -1053,8 +1039,6 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
 https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 #EXTINF:-1 tvg-id="iUmor.ro@SD" tvg-name="iUmor" group-title="Entertainment" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4c48b9b7c0f9592e0ddf1a120a54372d3c6828aaccca37c6bd1cf2775f09a119-256.webp",iUmor
 https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
-#EXTINF:-1 tvg-id="OliTV.in@SD" tvg-name="Oli TV" group-title="Entertainment" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f5566ca9187c8b1e45bb4938a3fd019aef138ba4494be79769093cc43f1d8806-256.webp",Oli TV
-https://live.olidigital.in/olitv/olitv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RadiowaCzworka.pl@SD" tvg-name="Radiowa Czworka" group-title="Entertainment" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f26fc035549b2ea9cc88b3deaeeb838c29d2a233c2545e69bec580d04271f9e-256.webp",Radiowa Czworka
 https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Roar.us@SD" tvg-name="Roar" group-title="Entertainment" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/26c8084b351939df40caf7ecb9d79b4cf6b6e031bc40016dbc89e77f0c4c60e7-256.webp",Roar
@@ -1107,10 +1091,12 @@ https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8
 https://live-news.asharq.com/asharq_1080p.m3u8
 #EXTINF:-1 tvg-id="AstraTV.gr@SD" tvg-name="Astra TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/4955ec113806f527c2941315453a6cb2003d2fe2999397c5a429b051982fc576.png",Astra TV
 https://server.gointernet.gr/live/livestream.m3u8
+#EXTINF:-1 tvg-id="AtacamaNoticias.cl@SD" tvg-name="Atacama Noticias" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9b26879abe0289bfe9babea1c668023d55e1b4d03da5abc894054244d3e8689c-256.webp",Atacama Noticias
+https://v2.tustreaming.cl/atacamanoticias/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="AtlanticoTelevision.es@HD" tvg-name="Atlantico Television" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8013bdc29acae9bd1dd7724bef801e2b3351948346ac771e2964599e82b03a57-256.webp",Atlantico Television
-https://live.atlanticotelevision.com/hls/hi/1_0/index.m3u8?tkn=4004860753
+https://live.atlanticotelevision.com/hls/hi/1_0/index.m3u8?tkn=2993620238
 #EXTINF:-1 tvg-id="BloombergTV.us@Plus" tvg-name="Bloomberg TV — +" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1899b2c4669f70f0a4178da40b4bdc5ead1b4a7dcb559c15e4707d29388ac532-256.webp",Bloomberg TV — +
-https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
+https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
 #EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-name="Botflix News Network" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/7a43830dca65e2f4615d8763816619ad3f20b91b3a33a9409d8f9fc0cf1f87c5.webp",Botflix News Network
 https://hls.botflix.tv/bnn/index.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-name="CBS News 24/7" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ff283ee2b720ed128da7fbf74fc1d86be3fad3b243662418c4b73a3e8dee2655-256.webp",CBS News 24/7
@@ -1168,9 +1154,9 @@ https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KurirTV.rs" tvg-name="Kurir TV" group-title="News",Kurir TV
 https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
 #EXTINF:-1 tvg-id="LaltroCorriereTV.it@SD" tvg-name="L'altro Corriere TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/331762bf2671beccb5c992d853a3057a9c7bd1e50795425f1a479b69ec135d81-256.webp",L'altro Corriere TV
-https://StreamCdnP2-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/chunklist_b1128000.m3u8
+https://StreamCdnB1-52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/chunklist_b1128000.m3u8
 #EXTINF:-1 tvg-id="LaCNews24.it@SD" tvg-name="LaC News 24" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/05ad8bc1031a2cf46a716714becaa0d105d861cb5ed02e1afb30a0399751f0f0-256.webp",LaC News 24
-https://StreamCdnB1-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8
+https://StreamCdnG18-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S27391994/HVvPMzy/chunklist_b3228000.m3u8
 #EXTINF:-1 tvg-id="LencaTV.hn@SD" tvg-name="Lenca TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/12276be6b40705140d0d6a845e0827cedd59033bdbabaa3792ff91ef11fc8d5a-256.webp",Lenca TV
 https://lencatelevision.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="LindellTV.us@SD" tvg-name="Lindell TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/009c4d8cca62db52253d38964f5d5971804ce878f6e2fa0532dfbfd7acf65887-256.webp",Lindell TV
@@ -1184,7 +1170,7 @@ https://stream-live.lrt.lt/radijas/stream03/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="MNaduTV.in@SD" tvg-name="M Nadu TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b5647583a182d1d42e71133c439c052f9395b1bc2839640d988e26a510c900a3-256.webp",M Nadu TV
 https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/chunks.m3u8
 #EXTINF:-1 tvg-id="MegaNews.gr@HD" tvg-name="Mega News" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/76344705b3d94873d28267d9e46bfa1eb88c9b6f7ad3878341f75ded052c362a-256.webp",Mega News
-https://streamcdne2-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/chunklist_b3200000.m3u8
+https://streamcdne3-c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/chunklist_b3200000.m3u8
 #EXTINF:-1 tvg-id="MonacoInfo.mc@SD" tvg-name="Monaco Info" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2b114a12e0148e14323c2396af5d910ba0d42e8e59d8973ceb5a39b1ad0cf961.png",Monaco Info
 https://webtv.monacoinfo.com/live/prod/index.m3u8
 #EXTINF:-1 tvg-id="NaftemporikiTV.gr@HD" tvg-name="Naftemporiki TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/5afa36d20ff426e45a551e036991522c193878385b95f00608808a2f1051e5e3-256.webp",Naftemporiki TV
@@ -1192,7 +1178,7 @@ https://telmaco.ascdn.broadpeak.io/nafteboriki/default/nafteboriki-audio_106621_
 #EXTINF:-1 tvg-id="NationalIranianCongressTV.us@SD" tvg-name="National Iranian Congress TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dddc362e56ebc2007e4f95a48be7ff2854c8a4321c64210881bac4d3a90496cb-256.webp",National Iranian Congress TV
 https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="News24.al@SD" tvg-name="News 24" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c2dee03815e8face77fd3c4630fe02692639bcfc1d5ac68afa2cbc2857aa44d7-256.webp",News 24
-https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1731157241
+https://tv.balkanweb.com/news24/livestream/chunks.m3u8?nimblesessionid=1733918317
 #EXTINF:-1 tvg-id="NewsMarathi24x7.in@SD" tvg-name="News Marathi 24x7" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d018eaab7c1027d8763bf0298127e08c1946c12419b9fda464bb84acbe83a3fe-256.webp",News Marathi 24x7
 https://live1.ottlive.co.in/newsmarathi/newsmarathi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="News1.th@SD" tvg-name="News1" group-title="News",News1
@@ -1205,6 +1191,8 @@ https://hls.pragnews.com/pragnews_720p.m3u8
 https://live.obslivestream.com/selvatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RudawTV.iq@SD" tvg-name="Rudaw TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f83d422a1b22231bf7f64f8dbd59159082dfc2e61fee91f4726a835447676b4e-256.webp",Rudaw TV
 https://live.rudaw.net/hls/rudaw-tv/stream_1080p.m3u8
+#EXTINF:-1 tvg-id="SachBedhadak.in@SD" tvg-name="Sach Bedhadak" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/08aac9665453c8563516d2f4065fd012d6f6874e45d33ab7d7e09df5340d6ecb-256.webp",Sach Bedhadak
+https://sbnews.nexcdn.online/sbnews/live/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ShamsTV.iq@SD" tvg-name="Shams TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/681e74c4b90fb713c09523d7531e2880d7fa48f6c4d4c0014e64b9833af8e1d0-256.webp",Shams TV
 https://stream.shams.tv/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae@HD" tvg-name="Sky News Arabia" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6ced949836ee06c55dc3adafb3c060c23fd3b6ff6d601bfc8d1373af5820b560-256.webp",Sky News Arabia
@@ -1222,7 +1210,7 @@ https://tv-trtarabi.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-id="TVJadran.hr@SD" tvg-name="TV Jadran" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/45c2a6dd4846607819cf95aba2dd7e12620b1954cd0a0b0ca62562c3a0c953a4.png",TV Jadran
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 #EXTINF:-1 tvg-id="UNUTV.md@SD" tvg-name="UNU TV" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6c22c444df4eb51cb4285966448542660c5faec743b98e469a7f645e8396f145-256.webp",UNU TV
-https://live.unutv.md/hls/unutv/4_7/index.m3u8?tkn=893955753
+https://live.unutv.md/hls/unutv/4_7/index.m3u8?tkn=2182039766
 #EXTINF:-1 tvg-id="VBCNews.in@SD" tvg-name="VBC News" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fb5c4e87356ea5afcc2ff1c06777d1ea52db3dca18adb861859bba3938acf7a5-256.webp",VBC News
 https://live.skystream.in/live/vbcthdpza/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Visir.is@SD" tvg-name="Visir" group-title="News" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dc576f48d9097196a2ec377511e424bf3af02e12acbf43f05f292a678bb3066e.jpg",Visir
@@ -1240,7 +1228,7 @@ https://hls.botflix.tv/tv/stream.m3u8
 #EXTINF:-1 tvg-id="CartoonCartoons.us@SD" tvg-name="Cartoon Cartoons" group-title="Kids" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/09acd859c81966bb7e0e0cdee7ebd8e236e9098129404d5923b069c89619b633-256.webp",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="ETV2.ee@SD" tvg-name="ETV 2" group-title="Kids" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/30b7e663e8260e67f6d428bbe483dcbf0d0d4768d9ff900b352070c78778ba3c-256.webp",ETV 2
-https://barf.err.ee/live/etv2-kval2/index.m3u8?id=28649415304484
+https://skroob.err.ee/live/etv2-kval2/index.m3u8?id=75355573228107
 #EXTINF:-1 tvg-id="TheIndieBeatTelevision.us@HD" tvg-name="The Indie Beat Television" group-title="Kids" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/523d50402749922786be0d5c4fbfd16f6d19db65d939535ca7d9b2b8cc5e50c0-256.webp",The Indie Beat Television
 https://tv.theindiebeat.fm/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="ZBCartoon.in@HD" tvg-name="ZB Cartoon" group-title="Kids" tvg-logo="https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/afbbcde7c004671003a31f0979a23c4b8e6b5c2bbadb690725456b5b9c639379-256.webp",ZB Cartoon
