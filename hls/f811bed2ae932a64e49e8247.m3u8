@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/audio.en.m3u8"
+#EXT-X-STREAM-INF:BANDWIDTH=2180400,AUDIO="audio"
+https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/WIFI-1896k-720p.m3u8?duration=0

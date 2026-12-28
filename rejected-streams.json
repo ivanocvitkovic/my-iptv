@@ -1076,28 +1076,6 @@
     "reason": "duplicate channel or validated playback URL"
   },
   {
-    "name": "TVRI — North Sulawesi",
-    "id": "TVRI.id",
-    "logo": "",
-    "tag": "General",
-    "genre": "",
-    "country": "ID",
-    "source": "Broadcast Atlas Official",
-    "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
-    "epg": "TVRI.id@NorthSulawesi",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "width": 1920,
-    "height": 1080,
-    "codec": "h264",
-    "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut-avc1_2500000=10000-mp4a_96000=20001.m3u8",
-    "manifest": null,
-    "attempts": 1,
-    "reason": "duplicate channel or validated playback URL"
-  },
-  {
     "name": "TVRI — North Sumatra",
     "id": "TVRI.id",
     "logo": "",
@@ -1138,7 +1116,7 @@
     "codec": "h264",
     "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua-avc1_2500000=10000-mp4a_96000=20001.m3u8",
     "manifest": null,
-    "attempts": 2,
+    "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
   },
   {
@@ -1159,6 +1137,28 @@
     "height": 1080,
     "codec": "h264",
     "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau-avc1_2500000=10000-mp4a_96000=20001.m3u8",
+    "manifest": null,
+    "attempts": 1,
+    "reason": "duplicate channel or validated playback URL"
+  },
+  {
+    "name": "TVRI — South Kalimantan",
+    "id": "TVRI.id",
+    "logo": "",
+    "tag": "General",
+    "genre": "",
+    "country": "ID",
+    "source": "Broadcast Atlas Official",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
+    "epg": "TVRI.id@SouthKalimantan",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "width": 1920,
+    "height": 1080,
+    "codec": "h264",
+    "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel-avc1_2500000=10004-mp4a_96000=20001.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1224,7 +1224,7 @@
     "width": 1920,
     "height": 1080,
     "codec": "h264",
-    "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra-avc1_2500000=10005-mp4a_96000=20001.m3u8",
+    "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra-avc1_2500000=10000-mp4a_96000=20001.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1557,7 +1557,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://liveprodapnortheast.akamaized.net/ap1/Channel-APTVqvs-AWS-Tokyo-2/Source-APTVqvs-10000-1-swyg20-BP-HD-4-VmYRYIYETkuD_live.m3u8",
+    "playback_url": "https://liveprodapnortheast.global.ssl.fastly.net/ap1/Channel-APTVqvs-AWS-Tokyo-2/Source-APTVqvs-10000-1-swyg20-BP-HD-4-VmYRYIYETkuD_live.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1603,7 +1603,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live-prod-aus-primary.akamaized.net/oz1/Channel-OZTVqvs-AWS-tokyo-2/Source-OZTVqvs-10000-1-sxrye5-BP-HD-4-N9pMVSzQs0u6_live.m3u8",
+    "playback_url": "https://live-prod-aus-primary.global.ssl.fastly.net/oz1/Channel-OZTVqvs-AWS-tokyo-2/Source-OZTVqvs-10000-1-sxrye5-BP-HD-4-N9pMVSzQs0u6_live.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1672,7 +1672,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live-prod-us-event-primary.global.ssl.fastly.net/evt/Channel-USEvt-AWS-virginia-2/Source-USEvt-10000-1-sdlg9j-BP-HD-4-W7WyphVQipuJ_live.m3u8",
+    "playback_url": "https://live-prod-us-event-primary.akamaized.net/evt/Channel-USEvt-AWS-virginia-2/Source-USEvt-10000-1-sdlg9j-BP-HD-4-W7WyphVQipuJ_live.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1695,7 +1695,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://live-prod-us-politics-primary.akamaized.net/pol/Channel-POL-AWS-virginia-2/Source-Pol-10000-1-slq1r5-BP-HD-4-O7Kj6FMgIYSk_live.m3u8",
+    "playback_url": "https://live-prod-us-politics-primary.global.ssl.fastly.net/pol/Channel-POL-AWS-virginia-2/Source-Pol-10000-1-slq1r5-BP-HD-4-O7Kj6FMgIYSk_live.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1741,7 +1741,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://lonestarr.err.ee/live/etvpluss-kval2/index.m3u8?id=85554314369602",
+    "playback_url": "https://yogurt.err.ee/live/etvpluss-kval2/index.m3u8?id=13829531557070",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -1953,15 +1953,15 @@
     "reason": "duplicate channel or validated playback URL"
   },
   {
-    "name": "TVRI — South Kalimantan",
+    "name": "TVRI — North Sulawesi",
     "id": "TVRI.id",
     "logo": "",
     "tag": "General",
     "genre": "",
     "country": "ID",
     "source": "Broadcast Atlas Official",
-    "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
-    "epg": "TVRI.id@SouthKalimantan",
+    "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8",
+    "epg": "TVRI.id@NorthSulawesi",
     "groups": [
       "International"
     ],
@@ -1969,7 +1969,7 @@
     "width": 1280,
     "height": 720,
     "codec": "h264",
-    "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel-avc1_1500000=10005-mp4a_96000=20001.m3u8",
+    "playback_url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut-avc1_1500000=10001-mp4a_96000=20001.m3u8",
     "manifest": null,
     "attempts": 1,
     "reason": "duplicate channel or validated playback URL"
@@ -2727,23 +2727,6 @@
     "attempts": 2
   },
   {
-    "name": "Access 19",
-    "id": "Access19.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/6e834979aeed91753b8f5b8b372f8ff047b4bd37e3981e9478be7bd4f138be02-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
-    "epg": "Access19.us@SD",
-    "groups": [
-      "USA"
-    ],
-    "result": "rejected",
-    "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
     "name": "ACN TV",
     "id": "ACNTV.cm",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/966106bd1b2007bf0bdab526412faedefe1add7a9cb206a289dacfa4f6d32012-256.webp",
@@ -3140,7 +3123,7 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "stream not found",
+    "reason": "playback failed",
     "attempts": 2
   },
   {
@@ -3176,23 +3159,6 @@
     "result": "rejected",
     "reason": "non-public, credentialed or unsupported URL",
     "attempts": 0
-  },
-  {
-    "name": "Anand TV",
-    "id": "AnandTV.uk",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/51105ebf6897a4c7a8e10f3107e4c11170a5b5e51761434a71e7fef984560ef7-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "UK",
-    "source": "Broadcast Atlas Official",
-    "url": "https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8",
-    "epg": "AnandTV.uk@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "reason": "below 720p (720x404)",
-    "attempts": 1
   },
   {
     "name": "Antena 1 Açores (Portugal)",
@@ -3244,7 +3210,7 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "below 720p (640x360)",
+    "reason": "below 720p (854x480)",
     "attempts": 1
   },
   {
@@ -3315,23 +3281,6 @@
     ],
     "result": "rejected",
     "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
-    "name": "Arpegio TV",
-    "id": "ArpegioTV.pe",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/dbff4dcdb72e9e4fa8c8349252048ec9ee513ce0ee8701cfb6a75ac98cf82b72.png",
-    "tag": "General",
-    "genre": "",
-    "country": "PE",
-    "source": "Broadcast Atlas Official",
-    "url": "https://vdo.oyotunserver.com/arpegio/video.m3u8",
-    "epg": "ArpegioTV.pe@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -3597,23 +3546,6 @@
     "attempts": 1
   },
   {
-    "name": "BIG Civic Channel",
-    "id": "BIGCivicChannel.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/c76ff689c045f2fc9eb0e2fea8df19d942a33780ad9c0cea87d9c08f3a22c1a8-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8",
-    "epg": "BIGCivicChannel.us@SD",
-    "groups": [
-      "USA"
-    ],
-    "result": "rejected",
-    "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
     "name": "Binge",
     "id": "Binge.us",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ab82c72063b91f0fc27be31a260b6162de09278e33e3ac33921e529fe5657c6d-256.webp",
@@ -3839,21 +3771,21 @@
     "attempts": 1
   },
   {
-    "name": "Canal 5 TV Max",
-    "id": "Canal5TVMax.py",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a01625ec8da62ec47450699b9ee1da134141b01a4bc1b763fb0c2576d7126c8c-256.webp",
+    "name": "Canal 9 Cosespu",
+    "id": "Canal9Cosespu.co",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/66725de7e8eab1114ee560a57d76588bac53bc94fcddee561b3539aafd8907b9-256.webp",
     "tag": "General",
     "genre": "",
-    "country": "PY",
+    "country": "CO",
     "source": "Broadcast Atlas Official",
-    "url": "https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8",
-    "epg": "Canal5TVMax.py@SD",
+    "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+    "epg": "Canal9Cosespu.co@SD",
     "groups": [
       "International"
     ],
     "result": "rejected",
-    "reason": "stream not found",
-    "attempts": 2
+    "reason": "below 720p (854x480)",
+    "attempts": 1
   },
   {
     "name": "Canal C del Zulia",
@@ -3907,23 +3839,6 @@
     "attempts": 0
   },
   {
-    "name": "Canal Donana",
-    "id": "CanalDonana.es",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/662ca2a61f16bc771b5ebaecb712948fbdf329a3743b6c681f111ad3ab843272-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "ES",
-    "source": "Broadcast Atlas Official",
-    "url": "https://secure5.todostreaming.es/live/division-alm.m3u8",
-    "epg": "CanalDonana.es@SD",
-    "groups": [
-      "Spain"
-    ],
-    "result": "rejected",
-    "reason": "stream not found",
-    "attempts": 2
-  },
-  {
     "name": "Canal DTV",
     "id": "CanalDTV.do",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/fa59adaf8a9fdf6c76b52110e05d01e26089f4cf09c151ad765d1c17d61ae62e-256.webp",
@@ -3955,6 +3870,23 @@
     ],
     "result": "rejected",
     "reason": "access denied or geographically restricted",
+    "attempts": 2
+  },
+  {
+    "name": "Canal Guapa",
+    "id": "CanalGuapa.py",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/3febd282d55ae63b172a86f5b35645e72294a73e113daf63e1e5dfb8b4302542-256.webp",
+    "tag": "Lifestyle",
+    "genre": "",
+    "country": "PY",
+    "source": "Broadcast Atlas Official",
+    "url": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
+    "epg": "CanalGuapa.py@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -4267,7 +4199,7 @@
       "Entertainment"
     ],
     "result": "rejected",
-    "reason": "below 720p (854x480)",
+    "reason": "below 720p (528x432)",
     "attempts": 1
   },
   {
@@ -4417,40 +4349,6 @@
     "source": "Broadcast Atlas Official",
     "url": "https://video.oct.dc.gov/out/u/DCC.m3u8",
     "epg": "DCC.us@SD",
-    "groups": [
-      "USA"
-    ],
-    "result": "rejected",
-    "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
-    "name": "Detroit Channel 10",
-    "id": "DetroitChannel10.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9031879a0c64031a1399b65ae304d370ad0983b242af9a7a1e1caf75a378bf76-256.webp",
-    "tag": "Legislative",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8",
-    "epg": "DetroitChannel10.us@SD",
-    "groups": [
-      "USA"
-    ],
-    "result": "rejected",
-    "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
-    "name": "Detroit Channel 21",
-    "id": "DetroitChannel21.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/85ecf4959f82e730e496f29b3dbfdaaa8f1b923facb73305246c81c204632da4-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8",
-    "epg": "DetroitChannel21.us@SD",
     "groups": [
       "USA"
     ],
@@ -4609,7 +4507,7 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "stream not found",
+    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -4972,8 +4870,8 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "stream not found",
-    "attempts": 2
+    "reason": "below 720p (426x238)",
+    "attempts": 1
   },
   {
     "name": "Finest TV",
@@ -5576,6 +5474,23 @@
     "attempts": 2
   },
   {
+    "name": "GMD TV",
+    "id": "GMDTV.gn",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9f537ad246c66806e56aa680c755cf587827e90ec534bee1d2a7165e8888871e-256.webp",
+    "tag": "General",
+    "genre": "",
+    "country": "GN",
+    "source": "Broadcast Atlas Official",
+    "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+    "epg": "GMDTV.gn@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "reason": "connection/read failure",
+    "attempts": 2
+  },
+  {
     "name": "GOD TV — USA",
     "id": "GODTV.uk",
     "logo": "",
@@ -5640,8 +5555,8 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "below 720p (854x480)",
-    "attempts": 1
+    "reason": "below 720p (640x288)",
+    "attempts": 2
   },
   {
     "name": "GS TV",
@@ -5760,7 +5675,7 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "playback timeout",
+    "reason": "unstable: playback timeout",
     "attempts": 2
   },
   {
@@ -5885,20 +5800,20 @@
     "attempts": 1
   },
   {
-    "name": "Imperial TV",
-    "id": "ImperialTV.bo",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/8f1047fc104f2e9d1a8a037af2f474e0ad7090a0015d86997904a388bea5933a-256.webp",
-    "tag": "General",
+    "name": "Imagen FM 105.1",
+    "id": "ImagenFM1051.hn",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/678e4e2fe5ea93cf40ff5b10239e7eab37e8e1f44578f61e7c8a003741184ce4-256.webp",
+    "tag": "Music",
     "genre": "",
-    "country": "BO",
+    "country": "HN",
     "source": "Broadcast Atlas Official",
-    "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-    "epg": "ImperialTV.bo@SD",
+    "url": "https://streaming.imagenfm105-1.com/hls/stream.m3u8",
+    "epg": "ImagenFM1051.hn@SD",
     "groups": [
       "International"
     ],
     "result": "rejected",
-    "reason": "stream not found",
+    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -5915,7 +5830,7 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "access denied or geographically restricted",
+    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -6107,7 +6022,7 @@
       "News"
     ],
     "result": "rejected",
-    "reason": "connection/read failure",
+    "reason": "connection/read timeout",
     "attempts": 2
   },
   {
@@ -6373,6 +6288,40 @@
     "attempts": 2
   },
   {
+    "name": "La 2",
+    "id": "La2.es",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d7866e6b528d35df9b4b19af5909104fe93012e1ee31a2a34c690e06db0b382d.svg",
+    "tag": "Public",
+    "genre": "",
+    "country": "ES",
+    "source": "Broadcast Atlas Official",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+    "epg": "La2.es@SD",
+    "groups": [
+      "Spain"
+    ],
+    "result": "rejected",
+    "reason": "playback timeout",
+    "attempts": 2
+  },
+  {
+    "name": "La 2 Canarias",
+    "id": "La2Canarias.es",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/95df3ed0923b9fa4bbb6920e69c2a8d4de0f665d2bf439b5ba2deff093c092e5-256.webp",
+    "tag": "Public",
+    "genre": "",
+    "country": "ES",
+    "source": "Broadcast Atlas Official",
+    "url": "https://ztnr.rtve.es/ztnr/5468585.m3u8",
+    "epg": "La2Canarias.es@SD",
+    "groups": [
+      "Spain"
+    ],
+    "result": "rejected",
+    "reason": "playback timeout",
+    "attempts": 2
+  },
+  {
     "name": "La 2 Catalunya",
     "id": "La2Catalunya.es",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/43b3af95a7dce66468e6862fdf45f906a887d0644619fd2bde496a69b432987b.svg",
@@ -6437,23 +6386,6 @@
     "groups": [
       "International",
       "News"
-    ],
-    "result": "rejected",
-    "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
-    "name": "LA36",
-    "id": "LA36.us",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b8f458ea2d31372cd142c1800ae82b744197c33e69a64aa56d8248b1d9b2e5cc.png",
-    "tag": "Education",
-    "genre": "",
-    "country": "US",
-    "source": "Broadcast Atlas Official",
-    "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
-    "epg": "LA36.us@SD",
-    "groups": [
-      "USA"
     ],
     "result": "rejected",
     "reason": "access denied or geographically restricted",
@@ -6530,23 +6462,6 @@
     "attempts": 2
   },
   {
-    "name": "Laura Dave Media TV",
-    "id": "LauraDaveMediaTV.cm",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/bd8dd764b6923809f14c7c4756563ebf1df43b353745e0e3e10dbace213a9ac6.png",
-    "tag": "General",
-    "genre": "",
-    "country": "CM",
-    "source": "Broadcast Atlas Official",
-    "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
-    "epg": "LauraDaveMediaTV.cm@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "reason": "playback timeout",
-    "attempts": 2
-  },
-  {
     "name": "Le Nouveau Manager TV",
     "id": "LeNouveauManagerTV.bj",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/2bad6a9c7496d2ba10ae00c199501491f24aa504683814304e851d410dee320f.jpg",
@@ -6561,7 +6476,25 @@
       "News"
     ],
     "result": "rejected",
-    "reason": "playback timeout",
+    "reason": "connection/read failure",
+    "attempts": 2
+  },
+  {
+    "name": "Lenca TV",
+    "id": "LencaTV.hn",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/12276be6b40705140d0d6a845e0827cedd59033bdbabaa3792ff91ef11fc8d5a-256.webp",
+    "tag": "News",
+    "genre": "",
+    "country": "HN",
+    "source": "Broadcast Atlas Official",
+    "url": "https://lencatelevision.com/hls/stream.m3u8",
+    "epg": "LencaTV.hn@SD",
+    "groups": [
+      "International",
+      "News"
+    ],
+    "result": "rejected",
+    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -6580,6 +6513,23 @@
     "result": "rejected",
     "reason": "non-public, credentialed or unsupported URL",
     "attempts": 0
+  },
+  {
+    "name": "Living Asia Channel",
+    "id": "LivingAsiaChannel.ph",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/779df448a026700fdfda8468b7456a1df0cd85fc539a06f8a7623618c20f1bc0-256.webp",
+    "tag": "Travel",
+    "genre": "",
+    "country": "PH",
+    "source": "Broadcast Atlas Official",
+    "url": "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
+    "epg": "LivingAsiaChannel.ph@HD",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "reason": "connection/read failure",
+    "attempts": 2
   },
   {
     "name": "Louga TV",
@@ -6749,7 +6699,7 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "below 720p (640x360)",
+    "reason": "below 720p (854x480)",
     "attempts": 1
   },
   {
@@ -6852,8 +6802,8 @@
       "Entertainment"
     ],
     "result": "rejected",
-    "reason": "below 720p (854x480)",
-    "attempts": 1
+    "reason": "connection/read failure",
+    "attempts": 2
   },
   {
     "name": "MC doualiya",
@@ -6921,8 +6871,8 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "below 720p (720x576)",
-    "attempts": 1
+    "reason": "connection/read failure",
+    "attempts": 2
   },
   {
     "name": "Mercy and Truth Ministries Television",
@@ -6955,8 +6905,8 @@
       "USA"
     ],
     "result": "rejected",
-    "reason": "below 720p (640x360)",
-    "attempts": 1
+    "reason": "access denied or geographically restricted",
+    "attempts": 2
   },
   {
     "name": "Météo Terrasse Fab",
@@ -7231,8 +7181,8 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "below 720p (720x576)",
-    "attempts": 1
+    "reason": "playback timeout",
+    "attempts": 2
   },
   {
     "name": "MTV Guyana",
@@ -7282,8 +7232,8 @@
       "International"
     ],
     "result": "rejected",
-    "reason": "below 720p (640x360)",
-    "attempts": 1
+    "reason": "stream not found",
+    "attempts": 2
   },
   {
     "name": "Nar-TV",
@@ -8178,23 +8128,6 @@
     "attempts": 2
   },
   {
-    "name": "ONDA DIGITAL",
-    "id": "ONDADIGITAL.pe",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ac4cb3b55c6ec21ea062e7039525abf7a97d9a88fd60b0c705be34d365286a20.jpg",
-    "tag": "General",
-    "genre": "",
-    "country": "PE",
-    "source": "Broadcast Atlas Official",
-    "url": "https://tv.ondadigital.pe/ondadigital/index.m3u8",
-    "epg": "ONDADIGITAL.pe@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "reason": "connection/read failure",
-    "attempts": 2
-  },
-  {
     "name": "Orszaggyules: OGY plenaris",
     "id": "OrszaggyulesOGYplenaris.hu",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/d374f318c53c9357b6bd94af484d6c2a52d72c2c8ad939221a46b2dad274448a-256.webp",
@@ -8264,24 +8197,6 @@
     "attempts": 1
   },
   {
-    "name": "Parliament Radio",
-    "id": "43fc1608-4ab7-4a9c-a670-052266c413e3",
-    "logo": "",
-    "tag": "News",
-    "genre": "",
-    "country": "",
-    "source": "Broadcast Atlas Official",
-    "url": "https://streamer.parliament.gov.zm:9446/;",
-    "epg": "43fc1608-4ab7-4a9c-a670-052266c413e3",
-    "groups": [
-      "International",
-      "News"
-    ],
-    "result": "rejected",
-    "reason": "non-public, credentialed or unsupported URL",
-    "attempts": 0
-  },
-  {
     "name": "Patefona TV",
     "id": "PatefonaTV.il",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/227857b4ec3fa586a5dcd29923df7266f4a8b056d8d0eb9c24d88457dced29ba-256.webp",
@@ -8317,20 +8232,20 @@
     "attempts": 0
   },
   {
-    "name": "Peer TV Sudtirol",
-    "id": "PeerTVSudtirol.it",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/b934ca7145d3a874e65ed0b20b1b5fbf9de70365d4ac238a4d181fcfccad0268-256.webp",
+    "name": "Peer TV South Tyrol",
+    "id": "PeerTVSouthTyrol.it",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/1a109cce64432dd5c834d1335bd3b71ac78b51f0e857d49a3f41ab79debbb7a5-256.webp",
     "tag": "Outdoor",
     "genre": "",
     "country": "IT",
     "source": "Broadcast Atlas Official",
-    "url": "https://iptv.peer.biz/live/peertv.m3u8",
-    "epg": "PeerTVSudtirol.it@SD",
+    "url": "https://iptv.peer.biz/live/peertv-en.m3u8",
+    "epg": "PeerTVSouthTyrol.it@SD",
     "groups": [
       "Italy"
     ],
     "result": "rejected",
-    "reason": "playback failed",
+    "reason": "unstable: playback failed",
     "attempts": 2
   },
   {
@@ -8646,6 +8561,23 @@
     "result": "rejected",
     "reason": "non-public, credentialed or unsupported URL",
     "attempts": 0
+  },
+  {
+    "name": "Radio Ideal",
+    "id": "RadioIdeal.hn",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/ea0ae7a1e43b037648dc33475a855275d3d6a1bb87b6c28662794fd542058c21-256.webp",
+    "tag": "Music",
+    "genre": "",
+    "country": "HN",
+    "source": "Broadcast Atlas Official",
+    "url": "https://www.idealfm104-7.com/hls/0/stream.m3u8",
+    "epg": "RadioIdeal.hn@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "reason": "connection/read failure",
+    "attempts": 2
   },
   {
     "name": "Radio IIII",
@@ -9156,8 +9088,8 @@
       "Entertainment"
     ],
     "result": "rejected",
-    "reason": "below 720p (256x144)",
-    "attempts": 1
+    "reason": "connection/read failure",
+    "attempts": 2
   },
   {
     "name": "RTNB TV",
@@ -9225,23 +9157,6 @@
     ],
     "result": "rejected",
     "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
-    "name": "RTV Novi Pazar",
-    "id": "RTVNoviPazar.rs",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/9afe0c43a881d2beeb2a9ab650c9db7797e234a938e7b5da5a6f96a099ba76e0-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "RS",
-    "source": "Broadcast Atlas Official",
-    "url": "https://tv.rtvnp.rs/stream.m3u8",
-    "epg": "RTVNoviPazar.rs@SD",
-    "groups": [
-      "Serbia"
-    ],
-    "result": "rejected",
-    "reason": "invalid media or video not decodable",
     "attempts": 2
   },
   {
@@ -9466,23 +9381,6 @@
     ],
     "result": "rejected",
     "reason": "connection/read failure",
-    "attempts": 2
-  },
-  {
-    "name": "SPC Canal 15",
-    "id": "SPCCanal15.bo",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/23615d8bb61b94ac2b723ecf3b74f71779adee55ebfe6d56bc1c6164e2a958a7-256.webp",
-    "tag": "General",
-    "genre": "",
-    "country": "BO",
-    "source": "Broadcast Atlas Official",
-    "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-    "epg": "SPCCanal15.bo@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "reason": "stream not found",
     "attempts": 2
   },
   {
@@ -9745,6 +9643,23 @@
     "attempts": 0
   },
   {
+    "name": "TDT Multimedia",
+    "id": "TDTMultimedia.bo",
+    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/21dd8d6056ffb5785d7c8b9be9e75337e99f8f3b39be1d5dbf40ae20cd3e72a6-256.webp",
+    "tag": "General",
+    "genre": "",
+    "country": "BO",
+    "source": "Broadcast Atlas Official",
+    "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
+    "epg": "TDTMultimedia.bo@SD",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "reason": "stream not found",
+    "attempts": 2
+  },
+  {
     "name": "Tele Azul",
     "id": "TeleAzul.do",
     "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/f0576f61b6173f00695788d7e947f40f7c13cb23719d03ce35cadc898fd5e209-256.webp",
@@ -9777,6 +9692,23 @@
     "result": "rejected",
     "reason": "non-public, credentialed or unsupported URL",
     "attempts": 0
+  },
+  {
+    "name": "Tele Proyecto TV",
+    "id": "TeleProyectoTV.do",
+    "logo": "https://imgur.com/LmBxN5x.png",
+    "tag": "General",
+    "genre": "",
+    "country": "DO",
+    "source": "Broadcast Atlas Official",
+    "url": "https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8",
+    "epg": "TeleProyectoTV.do@HD",
+    "groups": [
+      "International"
+    ],
+    "result": "rejected",
+    "reason": "below 720p (854x480)",
+    "attempts": 1
   },
   {
     "name": "Tele Radio Norte",
@@ -10031,24 +9963,6 @@
     ],
     "result": "rejected",
     "reason": "access denied or geographically restricted",
-    "attempts": 2
-  },
-  {
-    "name": "TJK TV",
-    "id": "TJKTV.tr",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/a31ec4548a7ce3e1f3b0e3937bbd34a60ad3e28e21c0ea3c53c6caa3a94cc078.png",
-    "tag": "Sports",
-    "genre": "",
-    "country": "TR",
-    "source": "Broadcast Atlas Official",
-    "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-    "epg": "TJKTV.tr@SD",
-    "groups": [
-      "International",
-      "Sports"
-    ],
-    "result": "rejected",
-    "reason": "connection/read failure",
     "attempts": 2
   },
   {
@@ -10495,23 +10409,6 @@
     "result": "rejected",
     "reason": "no stable public HLS rendition",
     "attempts": 1
-  },
-  {
-    "name": "TVGracia",
-    "id": "TVGracia.co",
-    "logo": "https://qaihytdxpdhftlewbrvd.supabase.co/storage/v1/object/public/channel-logos/69dc0436940b026dce3831120e67ff1936110ff45a17f01e1bbf180a7512b41b.png",
-    "tag": "Religious",
-    "genre": "",
-    "country": "CO",
-    "source": "Broadcast Atlas Official",
-    "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
-    "epg": "TVGracia.co@SD",
-    "groups": [
-      "International"
-    ],
-    "result": "rejected",
-    "reason": "stream not found",
-    "attempts": 2
   },
   {
     "name": "TVK",
@@ -11384,8 +11281,8 @@
       "USA"
     ],
     "result": "rejected",
-    "reason": "no stable public HLS rendition",
-    "attempts": 1
+    "reason": "invalid media or video not decodable",
+    "attempts": 2
   },
   {
     "name": "WRPI Troy, 91.5 FM",
