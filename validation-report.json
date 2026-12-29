@@ -1,15 +1,16 @@
 {
-  "checked_at": "2026-12-28T12:40:57.186637+00:00",
+  "checked_at": "2026-12-29T11:52:49.413718+00:00",
   "source": "https://broadcastatlas.com/official.m3u",
-  "candidates": 1158,
-  "attempted": 1138,
-  "playable_candidates": 582,
-  "published": 506,
-  "rejected": 652,
+  "candidates": 1164,
+  "attempted": 1144,
+  "playable_candidates": 585,
+  "published": 510,
+  "rejected": 654,
   "resolutions": {
+    "3840x2160": 1,
     "2560x1440": 1,
-    "1920x1080": 281,
-    "1664x936": 1,
+    "1920x1080": 284,
+    "1920x800": 1,
     "1536x864": 1,
     "1440x810": 1,
     "1280x720": 221
@@ -31,7 +32,8 @@
       "1280x720": 4
     },
     "USA": {
-      "1920x1080": 32,
+      "1920x1080": 31,
+      "1920x800": 1,
       "1280x720": 29
     },
     "United Kingdom": {},
@@ -44,24 +46,23 @@
       "1280x720": 4
     },
     "Italy": {
-      "1920x1080": 7,
+      "1920x1080": 8,
       "1280x720": 4
     },
     "Spain": {
-      "1920x1080": 12,
+      "1920x1080": 13,
       "1280x720": 12
     },
     "International": {
+      "3840x2160": 1,
       "2560x1440": 1,
-      "1920x1080": 196,
-      "1664x936": 1,
+      "1920x1080": 198,
       "1536x864": 1,
       "1440x810": 1,
       "1280x720": 157
     },
     "Sports": {
-      "1920x1080": 3,
-      "1280x720": 1
+      "1920x1080": 4
     },
     "Movies": {
       "1920x1080": 2,
@@ -69,7 +70,7 @@
     },
     "Entertainment": {
       "1920x1080": 7,
-      "1280x720": 11
+      "1280x720": 10
     },
     "Documentary": {
       "1920x1080": 1,
@@ -77,8 +78,8 @@
     },
     "News": {
       "2560x1440": 1,
-      "1920x1080": 45,
-      "1280x720": 34
+      "1920x1080": 43,
+      "1280x720": 35
     },
     "Kids": {
       "1920x1080": 2,
@@ -88,50 +89,45 @@
   "rejection_reasons": {
     "English not verified for Canada": 15,
     "duplicate candidate URL": 5,
-    "duplicate channel or validated playback URL": 76,
-    "no video track": 171,
-    "invalid media or video not decodable": 6,
-    "no stable public HLS rendition": 21,
-    "non-public, credentialed or unsupported URL": 107,
-    "below 720p (640x360)": 21,
-    "access denied or geographically restricted": 106,
+    "duplicate channel or validated playback URL": 75,
+    "no video track": 169,
+    "no stable public HLS rendition": 22,
+    "non-public, credentialed or unsupported URL": 109,
+    "invalid media or video not decodable": 8,
+    "below 720p (640x360)": 22,
+    "access denied or geographically restricted": 109,
+    "stream not found": 19,
     "below 720p (960x540)": 5,
     "below 720p (1024x576)": 15,
     "below 720p (200x160)": 1,
-    "below 720p (720x576)": 8,
-    "playback failed": 2,
-    "below 720p (854x480)": 13,
+    "below 720p (720x576)": 9,
+    "connection/read failure": 14,
+    "below 720p (426x240)": 4,
+    "below 720p (854x480)": 11,
     "below 720p (320x180)": 1,
     "below 720p (858x480)": 1,
     "below 720p (480x270)": 4,
     "below 720p (800x450)": 1,
+    "connection/read timeout": 1,
     "below 720p (540x360)": 1,
-    "below 720p (1152x648)": 1,
-    "connection/read failure": 22,
     "below 720p (720x406)": 1,
-    "below 720p (426x240)": 2,
-    "stream not found": 9,
-    "below 720p (528x432)": 1,
+    "below 720p (480x360)": 1,
     "below 720p (720x400)": 5,
     "below 720p (426x238)": 1,
+    "below 720p (360x288)": 1,
     "below 720p (852x480)": 2,
-    "below 720p (640x288)": 1,
     "below 720p (1092x614)": 2,
-    "below 720p (640x352)": 1,
-    "unstable: playback timeout": 1,
+    "below 720p (384x216)": 1,
     "below 720p (720x480)": 2,
-    "connection/read timeout": 1,
     "playback timeout": 7,
-    "below 720p (718x480)": 1,
     "below 720p (1270x720)": 2,
-    "below 720p (864x486)": 2,
     "below 720p (320x216)": 1,
+    "below 720p (864x486)": 1,
     "below 720p (960x720)": 1,
-    "unstable: playback failed": 1,
     "below 720p (1080x608)": 1,
     "below 720p (512x288)": 1,
+    "below 720p (256x144)": 1,
     "below 720p (270x480)": 1,
-    "below 720p (850x480)": 1,
     "below 720p (832x468)": 1
   }
 }
