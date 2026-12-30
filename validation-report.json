@@ -1,30 +1,31 @@
 {
-  "checked_at": "2026-12-29T11:52:49.413718+00:00",
+  "checked_at": "2026-12-30T11:28:29.845434+00:00",
   "source": "https://broadcastatlas.com/official.m3u",
-  "candidates": 1164,
-  "attempted": 1144,
-  "playable_candidates": 585,
-  "published": 510,
-  "rejected": 654,
+  "candidates": 1165,
+  "attempted": 1145,
+  "playable_candidates": 587,
+  "published": 512,
+  "rejected": 653,
   "resolutions": {
     "3840x2160": 1,
     "2560x1440": 1,
     "1920x1080": 284,
-    "1920x800": 1,
+    "1664x936": 1,
     "1536x864": 1,
+    "1280x1024": 1,
     "1440x810": 1,
-    "1280x720": 221
+    "1280x720": 222
   },
   "by_category": {
     "Bosnia and Herzegovina": {
-      "1280x720": 2
+      "1280x720": 3
     },
     "Croatia": {
       "1920x1080": 1,
       "1280x720": 4
     },
     "Serbia": {
-      "1920x1080": 3,
+      "1920x1080": 2,
       "1280x720": 3
     },
     "Canada": {
@@ -32,9 +33,8 @@
       "1280x720": 4
     },
     "USA": {
-      "1920x1080": 31,
-      "1920x800": 1,
-      "1280x720": 29
+      "1920x1080": 30,
+      "1280x720": 28
     },
     "United Kingdom": {},
     "Germany": {
@@ -46,7 +46,7 @@
       "1280x720": 4
     },
     "Italy": {
-      "1920x1080": 8,
+      "1920x1080": 6,
       "1280x720": 4
     },
     "Spain": {
@@ -56,13 +56,16 @@
     "International": {
       "3840x2160": 1,
       "2560x1440": 1,
-      "1920x1080": 198,
+      "1920x1080": 202,
+      "1664x936": 1,
       "1536x864": 1,
+      "1280x1024": 1,
       "1440x810": 1,
-      "1280x720": 157
+      "1280x720": 158
     },
     "Sports": {
-      "1920x1080": 4
+      "1920x1080": 2,
+      "1280x720": 1
     },
     "Movies": {
       "1920x1080": 2,
@@ -70,7 +73,7 @@
     },
     "Entertainment": {
       "1920x1080": 7,
-      "1280x720": 10
+      "1280x720": 12
     },
     "Documentary": {
       "1920x1080": 1,
@@ -78,7 +81,7 @@
     },
     "News": {
       "2560x1440": 1,
-      "1920x1080": 43,
+      "1920x1080": 46,
       "1280x720": 35
     },
     "Kids": {
@@ -90,44 +93,48 @@
     "English not verified for Canada": 15,
     "duplicate candidate URL": 5,
     "duplicate channel or validated playback URL": 75,
-    "no video track": 169,
-    "no stable public HLS rendition": 22,
-    "non-public, credentialed or unsupported URL": 109,
-    "invalid media or video not decodable": 8,
-    "below 720p (640x360)": 22,
-    "access denied or geographically restricted": 109,
-    "stream not found": 19,
+    "no video track": 174,
+    "no stable public HLS rendition": 23,
+    "non-public, credentialed or unsupported URL": 108,
+    "invalid media or video not decodable": 4,
+    "below 720p (640x360)": 24,
+    "access denied or geographically restricted": 112,
     "below 720p (960x540)": 5,
     "below 720p (1024x576)": 15,
     "below 720p (200x160)": 1,
     "below 720p (720x576)": 9,
-    "connection/read failure": 14,
-    "below 720p (426x240)": 4,
-    "below 720p (854x480)": 11,
+    "connection/read failure": 11,
     "below 720p (320x180)": 1,
+    "stream not found": 15,
     "below 720p (858x480)": 1,
     "below 720p (480x270)": 4,
     "below 720p (800x450)": 1,
-    "connection/read timeout": 1,
     "below 720p (540x360)": 1,
+    "below 720p (854x480)": 9,
+    "below 720p (1152x648)": 1,
     "below 720p (720x406)": 1,
-    "below 720p (480x360)": 1,
+    "below 720p (426x240)": 2,
     "below 720p (720x400)": 5,
     "below 720p (426x238)": 1,
-    "below 720p (360x288)": 1,
+    "connection/read timeout": 1,
     "below 720p (852x480)": 2,
+    "below 720p (640x356)": 1,
     "below 720p (1092x614)": 2,
-    "below 720p (384x216)": 1,
     "below 720p (720x480)": 2,
-    "playback timeout": 7,
+    "below 720p (718x480)": 1,
+    "playback timeout": 6,
+    "below 720p (640x352)": 1,
     "below 720p (1270x720)": 2,
     "below 720p (320x216)": 1,
     "below 720p (864x486)": 1,
     "below 720p (960x720)": 1,
+    "playback failed": 2,
     "below 720p (1080x608)": 1,
     "below 720p (512x288)": 1,
     "below 720p (256x144)": 1,
+    "unstable: playback failed": 1,
     "below 720p (270x480)": 1,
+    "below 720p (850x480)": 1,
     "below 720p (832x468)": 1
   }
 }
